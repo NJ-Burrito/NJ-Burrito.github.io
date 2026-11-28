@@ -1,0 +1,35 @@
+name: "Feature"
+description: "Propose a change to the website"
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area"
+      options:
+        - "Home page"
+        - "Arabic page"
+        - "Posts"
+        - "Story-Wrap pages"
+        - "Privacy / terms"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem"
+      description: "What gets in your way today."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal"
+      description: "What you would like instead."
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: "How we would know it works"
+      description: "Optional: a test, a check or a before/after."
