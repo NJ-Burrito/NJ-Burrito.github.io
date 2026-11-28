@@ -1,0 +1,42 @@
+# NJ-Burrito.github.io
+
+The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, Jordan, and the home of his free, open-source tools.
+
+🌐 **Live:** <https://nj-burrito.github.io/> · [بالعربية](https://nj-burrito.github.io/ar/)
+
+## What is here
+
+| Path | Page |
+|---|---|
+| `index.html`, `ar/index.html` | Portfolio, English and Arabic |
+| `story-wrap/` | [Story-Wrap](https://nj-burrito.github.io/story-wrap/) site and its series pages |
+| `posts/` | Post media |
+| `privacy/`, `terms/` | Privacy and terms |
+| `sitemap.xml` | Sitemap index for every tool site |
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| [QA-Wrap](https://nj-burrito.github.io/QA-Wrap/) | Browser extension that records a test and writes the bug report |
+| [Business-Wrap](https://nj-burrito.github.io/Business-Wrap/) | Requirements documents in Arabic and English |
+| [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/) | Working method and skills for Claude Code |
+| [NJ-Whip](https://nj-burrito.github.io/NJ-Whip/) | On-screen whip for Claude Code |
+| [Profile-Wrap](https://nj-burrito.github.io/Profile-Wrap/) | LinkedIn posts, your approval first |
+| [Story-Wrap](https://nj-burrito.github.io/story-wrap/) | Arabic story reels with Claude Code |
+| [NJ-Flush](https://nj-burrito.github.io/NJ-Flush/) | Free Windows RAM cleaner |
+| [NJ-Sort](https://nj-burrito.github.io/NJ-Sort/) | Keeps Windows desktop icons where you put them |
+
+## Run it locally
+
+Plain HTML, no build step. Open `index.html` in a browser, or serve the folder:
+
+```bash
+python -m http.server 8000
+```
+
+## Licence
+
+Site code: MIT, see [LICENSE](LICENSE). Fonts, photos, videos and post media are not covered; the LICENSE file lists them.
+
+Issues and fixes: [CONTRIBUTING.md](CONTRIBUTING.md). Security: [SECURITY.md](SECURITY.md).

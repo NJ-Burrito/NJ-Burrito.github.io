@@ -1,0 +1,50 @@
+name: "Bug"
+description: "Something in the website does not work as described"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste personal data.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area"
+      options:
+        - "Home page"
+        - "Arabic page"
+        - "Posts"
+        - "Story-Wrap pages"
+        - "Privacy / terms"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps"
+      description: "The smallest set of steps that shows it."
+      placeholder: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What you expected"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happened"
+      description: "Paste the error text, and attach a screenshot if it helps."
+    validations:
+      required: true
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: "Private data"
+      options:
+        - label: "I removed personal data."
+          required: true
