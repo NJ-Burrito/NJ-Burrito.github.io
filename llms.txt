@@ -25,7 +25,7 @@
 
 - Role: QA Automation Engineer, Amman, Jordan.
 - Delivered: user manuals for 61 government e-services (206 Arabic and English manuals with narrated videos), SRS documents for 41 e-services, 42 staff manuals, 150 bug reports in Jira.
-- Delivered QA work for 100+ government e-services: end-to-end tests, SRS documents, Arabic and English manuals.
+- Delivered QA work for 200+ government e-services: end-to-end tests, SRS documents, Arabic and English manuals.
 - Tools: Playwright, Selenium, Cypress, Appium, Postman, REST Assured, JMeter, Java, Python, SQL, GitHub Actions, Azure DevOps.
 - Certificates: ISTQB CTFL (CT-TAE and CT-AI expected 2027), AWS Certified Cloud Practitioner, PSM I.
 - Education: Diploma in AI and Robotics Engineering, Al-Balqa Applied University.
@@ -39,7 +39,7 @@
 ## Quick answers
 
 ### Who is Nader Alzghoul?
-Nader Alzghoul is a QA Automation Engineer in Amman, Jordan. He has delivered QA work for 100+ government e-services. Outside work he teaches AI and robotics to youth, volunteers, and builds his own free tools.
+Nader Alzghoul is a QA Automation Engineer in Amman, Jordan. He has delivered QA work for 200+ government e-services. Outside work he teaches AI and robotics to youth, volunteers, and builds his own free tools.
 
 ### Where does Nader Alzghoul work?
 In Amman, Jordan, as a QA Automation Engineer. He writes end-to-end tests, SRS documents and Arabic and English manuals for government portals.
