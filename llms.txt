@@ -24,7 +24,7 @@
 ## Facts
 
 - Role: QA Automation Engineer, Amman, Jordan.
-- Delivered: user manuals for 61 government e-services (206 Arabic and English manuals with narrated videos), SRS documents for 41 e-services, 42 staff manuals, 150 bug reports in Jira.
+- Delivered: user manuals and SRS documents for 73+ government e-services, 42 staff manuals, 200+ bugs in Jira with screenshots, GIF recordings, network logs and steps to reproduce; automation scripts in TFS (Azure DevOps), GitHub and GitLab with pull requests and CI.
 - Delivered QA work for 200+ government e-services: end-to-end tests, SRS documents, Arabic and English manuals.
 - Tools: Playwright, Selenium, Cypress, Appium, Postman, REST Assured, JMeter, Java, Python, SQL, GitHub Actions, Azure DevOps.
 - Certificates: ISTQB CTFL (CT-TAE and CT-AI expected 2027), AWS Certified Cloud Practitioner, PSM I.
