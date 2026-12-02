@@ -26,6 +26,7 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 | [Story-Wrap](https://nj-burrito.github.io/story-wrap/) | Arabic story reels with Claude Code |
 | [NJ-Flush](https://nj-burrito.github.io/NJ-Flush/) | Free Windows RAM cleaner |
 | [NJ-Sort](https://nj-burrito.github.io/NJ-Sort/) | Keeps Windows desktop icons where you put them |
+| [NJ-Wallpaper](https://nj-burrito.github.io/NJ-Wallpaper/) | Light live wallpaper for Windows with a seasonal pet |
 
 ## Run it locally
 
