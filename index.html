@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-23mgqyn0d9UemoMwCTYj3dj8aztTLCfMI1tAQSTzGlU=' 'sha256-3RfCsiwnn7lBOUiDnVD6r98XA4KZtc5J3D9uNCq1B5k=' 'sha256-1485xrBzlVeuTCUXif/B5YpiJhgu0asQ4/2x/uZWttY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-23mgqyn0d9UemoMwCTYj3dj8aztTLCfMI1tAQSTzGlU=' 'sha256-3RfCsiwnn7lBOUiDnVD6r98XA4KZtc5J3D9uNCq1B5k=' 'sha256-1485xrBzlVeuTCUXif/B5YpiJhgu0asQ4/2x/uZWttY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nader Alzghoul (NJ-Burrito) | QA Automation Engineer, Amman</title>
@@ -132,6 +132,7 @@ html[dir="rtl"] .does .flip{transform:scaleX(-1)}
 .btn-ink{background:var(--ink);color:var(--paper)}
 .btn-paper:hover{background:#F8F5EE}
 .btn-ink:hover{background:color-mix(in srgb,var(--ink) 80%,var(--accent))}
+.hero-mark nj-signature{display:block;inline-size:min(100%,15rem);margin-top:8px;color:var(--paper);--nj-sig-glow:color-mix(in srgb,var(--accent) 30%,#fff)}
 .hero-mark{display:grid;justify-items:center;gap:18px}
 .stage{width:100%;display:grid;place-items:center;perspective:1100px;cursor:pointer;border-radius:16px;-webkit-tap-highlight-color:transparent}
 .mark-box{width:min(40vw,500px);aspect-ratio:1}
@@ -149,6 +150,7 @@ html[lang="ar"] .tag{font:700 1.75rem/1.3 var(--display)}
  .hero .wrap{grid-template-columns:1fr;gap:12px;padding-top:84px;align-content:start}
  .hero-mark{order:-1}
  .mark-box{width:min(44vw,190px)}
+ .hero-mark nj-signature{inline-size:min(100%,11rem);margin-top:0}
  .hero-mark{gap:10px}
  .role{margin-top:16px}.does{margin-top:16px}.cta{margin-top:22px}
  .hero h1{font-size:clamp(3.25rem,15vw,3.75rem)}
@@ -720,6 +722,7 @@ html[dir="rtl"] .foot::before{background:linear-gradient(270deg,var(--teal) 0 25
         </div>
         <a class="tag" id="tag" href="#tester"><span data-l="en">Tester</span><span data-l="ar">يختبر</span></a>
         <p class="hint" id="hint"><span data-l="en">Tap the mark to switch role</span><span data-l="ar">اضغط على الشعار لتبديل الدور</span></p>
+        <nj-signature></nj-signature>
         <p class="sr" id="live" aria-live="polite"></p>
       </div>
     </div>
@@ -1599,5 +1602,6 @@ else{D.dataset.intro="skipped";D.classList.remove("intro-on");idleStart();heroIn
  requestAnimationFrame(tick);
 })();
 </script>
+<script src="nj-signature.js" defer></script>
 </body>
 </html>

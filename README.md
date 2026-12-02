@@ -4,6 +4,11 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 
 🌐 **Live:** <https://nj-burrito.github.io/> · [بالعربية](https://nj-burrito.github.io/ar/)
 
+<a href="https://nj-burrito.github.io/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/signature/nj-signature-dark.gif">
+  <img src="img/signature/nj-signature-light.gif" alt="Nader Alzghoul's signature" width="360">
+</picture></a>
+
 ## What is here
 
 | Path | Page |
