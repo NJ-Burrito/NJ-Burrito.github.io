@@ -8,7 +8,7 @@
 
 ## Projects
 
-- [Profile-Wrap](https://nj-burrito.github.io/Profile-Wrap/): free, open-source LinkedIn post manager and scheduler. Nothing goes out until you tap Allow. Source: https://github.com/NJ-Burrito/Profile-Wrap
+- [Profile-Wrap](https://nj-burrito.github.io/Profile-Wrap/): free, open-source LinkedIn post manager and scheduler. Nothing goes out until you tap Allow. Current version 0.8.0. Source: https://github.com/NJ-Burrito/Profile-Wrap
 - [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/): Claude Code plugin with one working method and 52 skills, each ending in a PASS or FAIL gate. Source: https://github.com/NJ-Burrito/NJ-Kit
 - [QA-Wrap](https://nj-burrito.github.io/QA-Wrap/): browser extension that records a manual test session, links each failure to the click behind it and writes the bug report. Arabic and English. Source: https://github.com/NJ-Burrito/QA-Wrap
 - [Business-Wrap](https://nj-burrito.github.io/Business-Wrap/): Claude Code plugin and MCP server that turns a process model or a walk through a live e-service into an Arabic and English requirements document, edited on the page that prints and exported to PDF and DOCX. Source: https://github.com/NJ-Burrito/Business-Wrap
