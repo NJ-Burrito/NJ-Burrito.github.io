@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yKsuKLo6f6hsM4LRGil0h/Vh1JDVbpj4YFvBFZ51iwY=' 'sha256-kphKw0KC501e+hr6c3bPWYe4ZN9wt6Q1mAtTunfjQmM=' 'sha256-O8abQGlhEkZD0BbxsN7QILMlMgLmyxy+JuXoSyu3KOM='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yKsuKLo6f6hsM4LRGil0h/Vh1JDVbpj4YFvBFZ51iwY=' 'sha256-Y3pjOTUT7t0ntc/ZILecjtinDvIcTmGRFv1smKvkpHc=' 'sha256-O8abQGlhEkZD0BbxsN7QILMlMgLmyxy+JuXoSyu3KOM='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>نادر الزغول (NJ-Burrito) | مهندس أتمتة ضمان الجودة، عمّان</title>
@@ -1645,8 +1645,8 @@ const intro={running:false,el:$("#intro"),
   const off=1-cl((f-198)/7);["#ilatin","#ilatinSheen","#iarname","#iarSheen"].forEach(s=>$(s).style.opacity=off);
   $("#iGlint").setAttribute("transform",`translate(${lerp(-60,460,E.move(cl((f-168)/40)))} 0)`);
   const bp=100*(1-E.move(cl((f-174)/40)))+"% 0";$("#ilatinSheen").style.backgroundPosition=bp;$("#iarSheen").style.backgroundPosition=bp},
- start(fast){if(this.running)return;this.running=true;this.speed=fast?1.8:1;idleOn=false;D.classList.add("intro-on");scrollTo({top:0,left:0,behavior:"instant"});
-  store("nj-intro","1");this.hash=location.hash;
+ start(fast,again){if(this.running)return;this.running=true;this.speed=fast?1.8:1;idleOn=false;D.classList.add("intro-on");scrollTo({top:0,left:0,behavior:"instant"});
+  store("nj-intro","1");this.hash=again?"":location.hash;
   if(!this.built){this.build();this.built=true}this.text();this.place();
   [".skip","header","main","footer"].forEach(s=>$(s).inert=true);
   const skip=$("#skipIntro");skip.tabIndex=0;skip.focus({preventScroll:true});this.el.removeAttribute("aria-hidden");this.el.setAttribute("role","dialog");this.el.setAttribute("aria-label",lang()==="ar"?"المقدمة":"Intro");
@@ -1666,9 +1666,9 @@ const intro={running:false,el:$("#intro"),
    if(hash&&hash.length>1){try{const t=document.getElementById(decodeURIComponent(hash.slice(1)));if(t)t.scrollIntoView({behavior:"instant",block:"start"})}catch(e){}}el.setAttribute("aria-hidden","true");el.removeAttribute("role");$("#skipIntro").tabIndex=-1};
   D.dataset.intro="done";idleStart();heroIn();
   const a=el.animate([{opacity:1},{opacity:0}],{duration:skipped?200:480,easing:skipped?"cubic-bezier(.3,0,.8,.15)":"cubic-bezier(.65,0,.35,1)",fill:"forwards"});
-  a.onfinish=done;
+  a.onfinish=()=>{done();a.cancel()};
   if(skipped&&!(hash&&hash.length>1))stage.focus({preventScroll:true});else if(document.activeElement===$("#skipIntro"))document.activeElement.blur()}};
-function replay(){if(RM.matches||intro.running)return;D.dataset.intro="playing";D.dataset.introFast="";intro.start(false)}
+function replay(){if(RM.matches||intro.running)return;D.dataset.intro="playing";D.dataset.introFast="";intro.start(false,true)}
 $("#replay").addEventListener("click",replay);
 $("#replayNav").addEventListener("click",e=>{const b=e.currentTarget;b.classList.remove("spin");void b.offsetWidth;if(!RM.matches)b.classList.add("spin");replay()});
 $("#replayNav").addEventListener("animationend",e=>e.currentTarget.classList.remove("spin"));
