@@ -32,6 +32,8 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 | [NJ-Flush](https://nj-burrito.github.io/NJ-Flush/) | Free Windows RAM cleaner |
 | [NJ-Sort](https://nj-burrito.github.io/NJ-Sort/) | Keeps Windows desktop icons where you put them |
 | [NJ-Wallpaper](https://nj-burrito.github.io/NJ-Wallpaper/) | Light live wallpaper for Windows with a seasonal pet |
+| [Open Camera](https://nj-burrito.github.io/Open-Camera/) | Webcam effects for Windows, 253 of them |
+| [NJ-Font](https://nj-burrito.github.io/NJ-Font/) | Four free font families for Arabic and Latin |
 
 ## Run it locally
 
