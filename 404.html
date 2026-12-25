@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-qX11GWqwAARPggKjQLn9CFoHnvGwiNFBLzShrpUsFpY='; style-src 'sha256-uA/vQ7+aZcYZ5aFOTxqW8YgNbpbkOA/Yrlj4dS4jT54='; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dnt++/gYPAAubhO1IwtOa2RtowJ8y6jQ2D1Vat3KFyo='; style-src 'sha256-1vixLDsNSjt03hZmJmXF9vBI805dhIdV/j6vwcccaNI='; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -12,12 +12,11 @@
 <style>
 /* 404 for the whole site: GitHub Pages serves this one file for every missing path at any depth, so every URL is absolute.
    The sheet's corner is folded along the diagonal of the NJ mark; pointing at the way out folds it further. */
-@font-face{font-family:"Thmanyah Serif Display";font-weight:700;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/thmanyahserifdisplay-Bold.woff2") format("woff2")}
-@font-face{font-family:"Thmanyah Serif Text";font-weight:400;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/thmanyahseriftext-Regular.woff2") format("woff2")}
-@font-face{font-family:"Thmanyah Sans";font-weight:500;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/thmanyahsans-Medium.woff2") format("woff2")}
-@font-face{font-family:"Thmanyah Sans";font-weight:900;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/thmanyahsans-Black.woff2") format("woff2")}
+@font-face{font-family:"NJ Serif Display";font-weight:400 700;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/nj-serif-display.woff2") format("woff2")}
+@font-face{font-family:"NJ Serif Text";font-weight:300 700;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/nj-serif-text.woff2") format("woff2")}
+@font-face{font-family:"NJ Sans";font-weight:200 900;font-style:normal;font-display:swap;src:url("https://nj-burrito.github.io/fonts/nj-sans.woff2") format("woff2")}
 @property --f{syntax:"<length>";inherits:true;initial-value:0px}
-:root{--accent:#3D7F7A;--teal-ink:#2A5F5B;--paper:#EFEAE0;--ink:#16171B;--mute:#4A4C50;--display:"Thmanyah Serif Display",serif;--text:"Thmanyah Serif Text",serif;--sans:"Thmanyah Sans",sans-serif;--fold:clamp(72px,13vw,170px)}
+:root{--accent:#3D7F7A;--teal-ink:#2A5F5B;--paper:#EFEAE0;--ink:#16171B;--mute:#4A4C50;--display:"NJ Serif Display",serif;--text:"NJ Serif Text",serif;--sans:"NJ Sans",sans-serif;--fold:clamp(72px,13vw,170px)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;min-height:100dvh;background:var(--teal-ink);color:var(--ink);font:400 1.125rem/1.6 var(--text);display:grid;grid-template-rows:1fr auto;padding:clamp(16px,3vw,44px);gap:clamp(18px,2.6vw,32px)}
@@ -73,14 +72,14 @@ nav :focus-visible{outline-color:var(--paper)}
 <li><a href="https://nj-burrito.github.io/NJ-Flush/"><bdi dir="ltr">NJ-Flush</bdi></a></li>
 <li><a href="https://nj-burrito.github.io/NJ-Sort/"><bdi dir="ltr">NJ-Sort</bdi></a></li>
 <li><a href="https://nj-burrito.github.io/NJ-Wallpaper/"><bdi dir="ltr">NJ-Wallpaper</bdi></a></li>
-<li><a href="https://nj-burrito.github.io/Open-Camera/"><bdi dir="ltr">Open Camera</bdi></a></li>
+<li><a href="https://nj-burrito.github.io/NJ-Camera/"><bdi dir="ltr">NJ-Camera</bdi></a></li>
 <li><a href="https://nj-burrito.github.io/NJ-Font/"><bdi dir="ltr">NJ-Font</bdi></a></li>
 <li><a href="https://nj-burrito.github.io/story-wrap/"><bdi dir="ltr">Story-Wrap</bdi></a></li>
 </ul></nav>
 <script>
 (function(){var d=document.documentElement,B="https://nj-burrito.github.io",$=function(i){return document.getElementById(i)},p=location.pathname,s=p;
 try{s=decodeURIComponent(p)}catch(e){}
-var K=['Profile-Wrap', 'NJ-Kit', 'QA-Wrap', 'Business-Wrap', 'NJ-Whip', 'NJ-Flush', 'NJ-Sort', 'NJ-Wallpaper', 'Open-Camera', 'NJ-Font', 'story-wrap', 'ar'],N={"story-wrap":"Story-Wrap","Open-Camera":"Open Camera"};
+var K=['Profile-Wrap', 'NJ-Kit', 'QA-Wrap', 'Business-Wrap', 'NJ-Whip', 'NJ-Flush', 'NJ-Sort', 'NJ-Wallpaper', 'NJ-Camera', 'NJ-Font', 'story-wrap', 'ar'],N={"story-wrap":"Story-Wrap"};
 function dist(a,b){var r=[],i,j,q,t;for(j=0;j<=b.length;j++)r[j]=j;for(i=1;i<=a.length;i++){q=r[0];r[0]=i;for(j=1;j<=b.length;j++){t=r[j];r[j]=Math.min(r[j]+1,r[j-1]+1,q+(a[i-1]===b[j-1]?0:1));q=t}}return r[b.length]}
 /* the answer depends on what was asked for: a real page with a slip in its name, a scanner, a CV, an old post, or none of these */
 function kind(){var seg=s.split("/").filter(Boolean),a=(seg[0]||"").toLowerCase().replace(/[ _]/g,"-"),best=null,n=3;

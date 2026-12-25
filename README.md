@@ -25,14 +25,14 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 |---|---|
 | [QA-Wrap](https://nj-burrito.github.io/QA-Wrap/) | Browser extension that records a test and writes the bug report |
 | [Business-Wrap](https://nj-burrito.github.io/Business-Wrap/) | Requirements documents in Arabic and English |
-| [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/) | Working method and skills for Claude Code |
-| [NJ-Whip](https://nj-burrito.github.io/NJ-Whip/) | On-screen whip for Claude Code |
+| [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/) | A working method in 63 skills |
+| [NJ-Whip](https://nj-burrito.github.io/NJ-Whip/) | An on-screen whip for Windows |
 | [Profile-Wrap](https://nj-burrito.github.io/Profile-Wrap/) | LinkedIn posts, your approval first |
-| [Story-Wrap](https://nj-burrito.github.io/story-wrap/) | Arabic story reels with Claude Code |
+| [Story-Wrap](https://nj-burrito.github.io/story-wrap/) | Arabic animated story reels |
 | [NJ-Flush](https://nj-burrito.github.io/NJ-Flush/) | Free Windows RAM cleaner |
 | [NJ-Sort](https://nj-burrito.github.io/NJ-Sort/) | Keeps Windows desktop icons where you put them |
 | [NJ-Wallpaper](https://nj-burrito.github.io/NJ-Wallpaper/) | Light live wallpaper for Windows with a seasonal pet |
-| [Open Camera](https://nj-burrito.github.io/Open-Camera/) | Webcam effects for Windows, 253 of them |
+| [NJ-Camera](https://nj-burrito.github.io/NJ-Camera/) | Webcam effects for Windows, 253 of them |
 | [NJ-Font](https://nj-burrito.github.io/NJ-Font/) | Four free font families for Arabic and Latin |
 
 ## Run it locally
@@ -45,6 +45,6 @@ python -m http.server 8000
 
 ## Licence
 
-Site code: MIT, see [LICENSE](LICENSE). Fonts, photos, videos and post media are not covered; the LICENSE file lists them.
+Site code: MIT, see [LICENSE](LICENSE). Photos, videos and post media are not covered; the LICENSE file lists them. The fonts are NJ-Font, under the SIL Open Font License ([fonts/OFL-NJ-Font.txt](fonts/OFL-NJ-Font.txt)).
 
 Issues and fixes: [CONTRIBUTING.md](CONTRIBUTING.md). Security: [SECURITY.md](SECURITY.md).

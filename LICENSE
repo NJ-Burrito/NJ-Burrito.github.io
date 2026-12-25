@@ -25,8 +25,8 @@ SOFTWARE.
 Scope: the MIT licence above covers the site's own code (HTML, CSS, JavaScript,
 sitemaps, robots.txt). It does not cover:
 
-- the font files in `fonts/` (Thmanyah, by شركة ثمانية), which keep their
-  publisher's licence terms and are not licensed for reuse by this repository;
+- the font files in `fonts/` (NJ-Font), which are under the SIL Open Font
+  License 1.1; see `fonts/OFL-NJ-Font.txt`;
 - photos, portraits, videos, images and posts in `img/`, `posts/` and
   `story-wrap/media/`, which are © Nader Alzghoul, all rights reserved, unless
   a file says otherwise.
