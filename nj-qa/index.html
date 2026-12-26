@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-i4YELbPiMMR0IQqUqjkq84cv9HdxXDzGANJ6WhXJhQQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NJ-QA: the crew that looks past your list</title>
+<meta name="description" content="NJ-QA is a crew of Claude Code agents that tests a service's notes, proves each verdict with a picture, then looks for what nobody wrote down. You decide.">
+<link rel="canonical" href="https://nj-burrito.github.io/nj-qa/">
+<link rel="alternate" hreflang="en" href="https://nj-burrito.github.io/nj-qa/">
+<link rel="alternate" hreflang="ar" href="https://nj-burrito.github.io/nj-qa/ar/">
+<link rel="alternate" hreflang="x-default" href="https://nj-burrito.github.io/nj-qa/">
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<meta name="author" content="Nader Alzghoul (NJ-Burrito)">
+<meta name="theme-color" content="#090F22">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="NJ-Burrito">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NJ-QA: the crew that looks past your list">
+<meta property="og:description" content="NJ-QA is a crew of Claude Code agents that tests a service's notes, proves each verdict with a picture, then looks for what nobody wrote down. You decide.">
+<meta property="og:url" content="https://nj-burrito.github.io/nj-qa/">
+<meta property="og:image" content="https://nj-burrito.github.io/nj-qa/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A form in the dark. A flashlight passes the shop name and the date, stops on a total fee of minus 20.00 and circles it in red. Then four choices: Approve, Edit, Reject, Ask.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NJ-QA: the crew that looks past your list">
+<meta name="twitter:description" content="NJ-QA is a crew of Claude Code agents that tests a service's notes, proves each verdict with a picture, then looks for what nobody wrote down. You decide.">
+<meta name="twitter:image" content="https://nj-burrito.github.io/nj-qa/media/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://nj-burrito.github.io/nj-qa/#page", "url": "https://nj-burrito.github.io/nj-qa/", "name": "NJ-QA: the crew that looks past your list", "description": "NJ-QA is a crew of Claude Code agents that tests a service's notes, proves each verdict with a picture, then looks for what nobody wrote down. You decide.", "inLanguage": "en", "author": {"@id": "https://nj-burrito.github.io/#person"}}</script>
+<link rel="preload" href="../fonts/nj-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"NJ Serif Display";font-weight:400 700;font-display:swap;src:url("../fonts/nj-serif-display.woff2") format("woff2")}
+@font-face{font-family:"NJ Sans";font-weight:200 900;font-display:swap;src:url("../fonts/nj-sans.woff2") format("woff2")}
+@font-face{font-family:"NJ Mono";font-weight:200 800;font-display:swap;src:url("media/nj-mono.woff2") format("woff2")}
+:root{--paper:url("media/paper-lit.webp")}
+:root{--night:#090F22;--glass:#10162A;--card:#192037;--line:#2B3452;--text:#E9E6DF;--muted:#B0B7CA;--gold:#D2A863;--cream:#F4ECD9;--ink:#0F1A38;--blue:#A9C6FF;--red:#C4372C;--pad:clamp(20px,5vw,72px);--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--text);font:400 1.0625rem/1.65 "NJ Sans",system-ui,sans-serif;overflow-x:hidden}
+[lang=ar] body{line-height:1.9}
+h1,h2{font-family:"NJ Serif Display",serif;font-weight:700;color:var(--cream);text-wrap:balance}
+a{color:inherit}img,video{display:block;max-width:100%}
+:focus-visible{outline:3px solid #60BACD;outline-offset:3px;border-radius:4px}
+.skip{position:absolute;inset-inline-start:12px;top:-70px;background:var(--cream);color:var(--ink);padding:10px 16px;border-radius:8px;z-index:9}.skip:focus{top:12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px var(--pad);position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}.brand img{width:52px;height:52px}
+.brand b{display:block;font:800 1.4rem/1.15 "NJ Sans";letter-spacing:.02em;color:var(--cream)}.brand small{display:block;font-size:.8rem;line-height:1.3;color:var(--muted);border-top:1px solid var(--gold);padding-top:2px}
+nav{display:flex;gap:4px}nav a{text-decoration:none;font-weight:600;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px}nav a:hover{background:var(--card)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:24px;min-height:calc(100dvh - 90px);max-width:1680px;margin:0 auto;padding-inline-start:var(--pad)}
+h1{font-size:clamp(3rem,7.2vw,7rem);line-height:1.02;letter-spacing:-.01em}h1 span{display:block}
+[lang=ar] h1{letter-spacing:0;line-height:1.35}
+.sub{margin-top:26px;font-size:1.25rem;color:#C9D0E4;max-width:26em}
+.second{margin-top:14px;font-size:1.3rem;font-weight:600;color:#E4C690;text-align:left}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:8px;font:700 1.0625rem "NJ Sans";text-decoration:none;border:2px solid #7681A0;background:none;color:var(--text);cursor:pointer;transition:transform .12s var(--e),background-color .2s}
+.btn:active{transform:scale(.97)}.btn:hover{background:var(--card)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#0B1530}.btn.gold:hover{background:#DCB578}
+.motto{margin-top:34px;color:var(--muted);font-weight:600}
+.scenewrap{min-width:0;position:relative}
+#stage{width:100%;aspect-ratio:1/1;max-height:calc(100dvh - 170px);overflow:hidden}
+.under{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px var(--pad) 16px 16px}
+.under p{color:var(--blue);font-weight:600}.under .btn{min-height:44px;padding:0 16px;font-size:.9rem;border-width:1px}
+#stillacts{display:flex;gap:10px;flex-wrap:wrap;width:100%}#stillacts[hidden],#pause[hidden]{display:none}
+#stillacts span{border:1px solid #7681A0;border-radius:8px;padding:6px 18px;font-weight:700}#stillacts span:first-child{background:var(--gold);border-color:var(--gold);color:#0B1530}
+section{padding:clamp(72px,11vw,150px) var(--pad);position:relative}
+.in{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(2.1rem,4.6vw,4rem);line-height:1.1}[lang=ar] h2{line-height:1.45}
+.lead{margin-top:16px;color:#C9D0E4;font-size:1.2rem;max-width:36em}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+.lamp{isolation:isolate}.lamp::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(46% 52% at var(--lx,70%) 50%,rgba(255,231,174,.13),transparent 70%);opacity:1;transition:opacity .9s var(--e)}
+[dir=rtl] .lamp::before{--lx:30%}.dim .lamp:not(.lit)::before{opacity:0}
+.sheet{list-style:none;display:grid;gap:14px}
+.sheet li{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--cream);color:var(--ink);padding:20px 24px;border-radius:6px;font-weight:600;font-size:1.15rem;transition:background-color .6s var(--e),color .6s var(--e)}
+.dim .lamp:not(.lit) .sheet li{background:#131B33;color:#9CA6C4}
+.sheet li:nth-child(2){transition-delay:.12s}.sheet li:nth-child(3){transition-delay:.24s}
+.v{font-size:.9rem;font-weight:800;white-space:nowrap;border:2px solid currentColor;border-radius:99px;padding:2px 14px}.sheet .v.ok{color:#2E5E1F}.sheet .v.no,.ev .v{color:#A72A20}.dim .lamp:not(.lit) .sheet .v{color:inherit}
+.film{margin-top:44px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1040/600;background:var(--glass)}.film video{width:100%;height:100%}
+.flow{list-style:none;display:flex;gap:0;margin-top:52px;direction:ltr;counter-reset:s}
+.flow li{flex:1;text-align:center;position:relative;padding-top:54px;font-weight:700;unicode-bidi:plaintext}
+.flow li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:calc(50% - 20px);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#0B1530;z-index:1;font-weight:800;transition:background-color .5s}
+.flow li+li::after{content:"";position:absolute;top:19px;right:calc(50% + 24px);width:calc(100% - 48px);height:2px;background:var(--gold);transform-origin:left;transition:transform .7s var(--e)}
+.dim .lamp:not(.lit) .flow li+li::after{transform:scaleX(0)}.flow li:nth-child(3)::after{transition-delay:.25s}.flow li:nth-child(4)::after{transition-delay:.5s}
+.ev{background:#F4ECD9 var(--paper,none);color:var(--ink);border-radius:14px;padding:clamp(22px,4vw,44px)}
+.ev label,.ev .k{display:block;color:#3E4967;font-size:1.05rem;margin-bottom:8px}
+.ev .field{position:relative;border:2px solid var(--ink);border-radius:4px;background:#FFFDF6;padding:14px 22px;font:600 clamp(2rem,4.6vw,3.6rem)/1.3 "NJ Mono",monospace;direction:ltr}
+.ev .field b{font:inherit;display:inline-block;position:relative;padding:0 .2em}
+.ev .field b::after{content:"";position:absolute;inset:-.08em -.1em;border:6px solid var(--red);border-radius:50%;transform:rotate(-2deg);transition:opacity .4s .3s,transform .5s var(--e) .3s}
+.dim .lamp:not(.lit) .ev .field b::after{opacity:0;transform:rotate(-2deg) scale(1.35)}
+.ev .row{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-top:20px;font-weight:700}
+.call{background:var(--cream);color:var(--ink)}.call h2{color:var(--ink)}.call .lead{color:#3E4967}
+.call .btn{border-color:#666E88;color:var(--ink)}.call .btn:hover{background:#E8DABB}.call .btn.gold{background:#7D5220;border-color:#7D5220;color:#FFF7E3}.call .btn.gold:hover{background:#65411A}
+.call .try{margin-top:36px;font-weight:700}.call .cta{margin-top:12px}
+#stamp{display:block;min-height:2.6em;margin-top:22px;font:800 1.7rem/1.5 "NJ Serif Display";color:#1F6B45}
+#stamp.in{animation:stamp .28s var(--e)}@keyframes stamp{from{transform:scale(1.25);opacity:0}}
+.crew{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px;margin-top:52px}
+.crew li{display:flex;gap:18px;align-items:center}.crew img{width:96px;height:96px;flex:none}.crew b{display:block;font-size:1.2rem;color:var(--c)}.crew i{font-style:normal;font-size:.95rem;font-weight:700;color:var(--cream)}.crew p{color:var(--muted);font-size:.98rem;line-height:1.55}[lang=ar] .crew p{line-height:1.8}
+.end{text-align:center}.end .lead{margin-inline:auto}.end .cta{justify-content:center}
+nj-signature{display:block;width:220px;margin:52px auto 0;color:var(--cream)}
+footer{border-top:1px solid var(--line);padding:28px var(--pad);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted)}footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:960px){.hero{grid-template-columns:1fr;padding-inline-start:0;min-height:0}.hero>div:first-child{padding:12px var(--pad) 0}#stage{max-height:none;max-width:680px;margin:0 auto}.hero{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero>div:first-child{display:contents}.hero>div:first-child>*{order:3;margin-inline:var(--pad);align-self:flex-start;max-width:calc(100% - 2*var(--pad))}.hero>div:first-child>h1{order:1;margin-top:8px}.hero>div:first-child>.cta{margin-top:26px}.scenewrap{order:2;margin-top:20px}.under{padding-bottom:0}.under{padding-inline:var(--pad)}.split{grid-template-columns:1fr}.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.crew{grid-template-columns:1fr}.flow{flex-wrap:wrap;row-gap:24px}.flow li{flex:0 0 50%}.flow li:nth-child(3)::after{display:none}nav a.how{display:none}.sheet li{padding:16px;font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.scene{display:block;width:100%;height:100%;overflow:visible}
+.scene .lb{font:400 34px "NJ Sans",sans-serif;fill:#6F7EAE}.scene .vm{font:600 70px "NJ Mono","NJ Sans",monospace;fill:#4A5C92}.scene .va{font:700 62px "NJ Sans",sans-serif;fill:#4A5C92}
+.scene .bx{fill:none;stroke:#3A4A78;stroke-width:3}
+.scene .on .lb,.scene .lb.dk{fill:#3E4967}.scene .on .vm,.scene .on .va,.scene .card .vm{fill:#0F1A38}.scene .on .bx{fill:#FFFDF6;stroke:#0F1A38}
+.scene .ring{fill:none;stroke:#C4372C;stroke-width:10;stroke-linecap:round}
+.scene .ct{font:700 52px "NJ Serif Display",serif;fill:#0F1A38}.scene .bt{font:700 30px "NJ Sans",sans-serif}
+.scene .lit,.scene .torch{pointer-events:none}
+</style>
+<script src="../nj-signature.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="./"><img src="media/mark.svg" width="52" height="52" alt=""><span><b dir="ltr">NJ-QA</b><small>Quality Center</small></span></a>
+<nav aria-label="NJ-QA"><a class="how" href="#how">How it works</a><a href="ar/" lang="ar" hreflang="ar">العربية</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<div class="hero">
+<div>
+<h1><span>Nobody </span><span>wrote this </span><span>one down. </span></h1>
+<p class="sub">A crew of AI testers works your list of notes, then goes looking past it.</p>
+<p class="second" lang="ar" dir="rtl">يختبرون القائمة، ثم يفتّشون ما لم يكتبه أحد.</p>
+<div class="cta"><a class="btn gold" href="#how">See how it works</a><a class="btn" href="#contact">Contact Nader</a></div>
+<p class="motto">Found by the crew. Decided by you.</p>
+</div>
+<div class="scenewrap">
+<div id="stage"><svg class="scene" viewBox="0 0 900 900" data-rtl="0" role="img" aria-label="A form in the dark. A flashlight passes the shop name and the date, stops on a total fee of minus 20.00 and circles it in red. Then four choices: Approve, Edit, Reject, Ask." preserveAspectRatio="xMinYMid meet">
+<defs><radialGradient id="hg"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="hm" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1100" height="1100"><ellipse class="hole" cx="330" cy="554" rx="330" ry="165" fill="url(#hg)"/></mask></defs>
+<g class="dark"><image href="media/paper-dark.webp" width="900" height="900"/><g class="off"><text class="lb" x="60" y="130" >Shop name</text><rect class="bx" x="60" y="150" width="1500" height="112" rx="4"/><text class="vm" x="96" y="230" >Sample Shop</text><text class="lb" x="60" y="312" >Licence valid until</text><rect class="bx" x="60" y="332" width="1500" height="112" rx="4"/><text class="vm" x="96" y="412" >2027-08-30</text><text class="lb" x="60" y="494" >Total fee</text><rect class="bx" x="60" y="514" width="1500" height="112" rx="4"/><text class="vm" x="96" y="594" >-20.00</text><text class="lb" x="60" y="676" >Branches</text><rect class="bx" x="60" y="696" width="1500" height="112" rx="4"/><text class="vm" x="96" y="776" >2</text></g></g>
+<path class="cone" fill="#FFE7AE" opacity=".16"/>
+<g class="lit" mask="url(#hm)"><rect x="-500" y="-100" width="1900" height="1100" fill="#F8E8C6"/><image href="media/paper-lit.webp" width="900" height="900"/><g class="on"><text class="lb" x="60" y="130" >Shop name</text><rect class="bx" x="60" y="150" width="1500" height="112" rx="4"/><text class="vm" x="96" y="230" >Sample Shop</text><text class="lb" x="60" y="312" >Licence valid until</text><rect class="bx" x="60" y="332" width="1500" height="112" rx="4"/><text class="vm" x="96" y="412" >2027-08-30</text><text class="lb" x="60" y="494" >Total fee</text><rect class="bx" x="60" y="514" width="1500" height="112" rx="4"/><text class="vm" x="96" y="594" >-20.00</text><text class="lb" x="60" y="676" >Branches</text><rect class="bx" x="60" y="696" width="1500" height="112" rx="4"/><text class="vm" x="96" y="776" >2</text></g></g>
+<ellipse class="ring" cx="243" cy="571" rx="178" ry="60" pathLength="1" transform="rotate(-2 243 571)"/>
+<g class="torch" transform="translate(748 790) rotate(-140)"><g transform="translate(10 0) scale(1 1) rotate(170.5)"><image href="media/torch.webp" x="-150" y="-55.1" width="300" height="110.2"/></g></g>
+<image class="sana" href="media/scavenger.svg" x="680" y="690" width="210" height="210"/>
+<ellipse class="flash" cx="330" cy="571" rx="460" ry="280" fill="url(#hg)" opacity="0"/>
+<rect class="scrim" x="-800" y="-200" width="2500" height="1300" fill="#090F22" opacity="0"/>
+<g class="card" opacity="0"><rect x="30" y="170" width="840" height="520" rx="18" fill="#F8F6EF"/>
+<text class="ct" x="450" y="250" text-anchor="middle">Your call</text>
+<rect x="88" y="290" width="724" height="236" rx="8" fill="#fffdf6" stroke="#C3BCAA"/>
+<text class="lb dk" x="450" y="354" text-anchor="middle">Total fee</text>
+<text class="vm" x="450" y="458" text-anchor="middle" direction="ltr">-20.00</text>
+<ellipse cx="450" cy="434" rx="178" ry="60" fill="none" stroke="#C4372C" stroke-width="10"/>
+<g transform="translate(0 572)"><g><rect x="88" y="0" width="172" height="78" rx="10" fill="#D2A863" stroke="#D2A863" stroke-width="2"/><text class="bt" x="174" y="50" text-anchor="middle" fill="#0B1530">Approve</text></g><g><rect x="276" y="0" width="172" height="78" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="362" y="50" text-anchor="middle" fill="#F1ECE2">Edit</text></g><g><rect x="464" y="0" width="172" height="78" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="550" y="50" text-anchor="middle" fill="#F1ECE2">Reject</text></g><g><rect x="652" y="0" width="172" height="78" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="738" y="50" text-anchor="middle" fill="#F1ECE2">Ask</text></g></g></g>
+</svg></div>
+<div class="under"><p>Sana checks where no note points.</p><button type="button" class="btn" id="pause" aria-pressed="false" data-pause="Pause the scene" data-play="Play the scene">Pause the scene</button>
+<div id="stillacts" hidden aria-hidden="true"><span>Approve</span><span>Edit</span><span>Reject</span><span>Ask</span></div></div>
+</div>
+</div>
+<section id="how"><div class="in">
+<h2>It works behind your window</h2><p class="lead">The crew tests in its own windows while you keep working. When something is ready, the proof comes to you.</p>
+<div class="film"><video muted loop playsinline controls preload="none" width="1040" height="600" poster="media/hero.webp" aria-label="A film of the crew: a tester fills a sample permit request, an expired licence is accepted, the date is ringed, and you are asked to decide."><source src="media/hero.webm" type="video/webm"><source src="media/hero.mp4" type="video/mp4"></video></div>
+</div></section>
+<section id="notes" class="lamp"><div class="in split"><div><h2>First, your notes</h2><p class="lead">Each note gets a verdict, and each verdict comes with a picture from the live screen.</p></div><ul class="sheet"><li><span>The shop name is required</span><span class="v ok">Fixed</span></li><li><span>A past date is refused</span><span class="v no">Not fixed</span></li><li><span>Branches takes numbers only</span><span class="v ok">Fixed</span></li></ul></div></section>
+<section id="gather" class="lamp"><div class="in"><h2>Gather first</h2><p class="lead">Before anyone tests, Hamza reads the live workflow behind the form: who receives the request, and what happens next.</p><ol class="flow"><li>Applicant</li><li>Officer</li><li>Manager</li><li>Approved</li></ol></div></section>
+<section id="prove" class="lamp"><div class="in split"><div><h2>Then prove it</h2><p class="lead">A verdict without a picture does not count. The tester rings the exact value, and Adil checks the picture again before you see it.</p></div>
+<div class="ev"><span class="k">Licence valid until</span><div class="field"><b>2025-03-31</b></div><div class="row"><span>A past date is refused</span><span class="v">Not fixed</span></div></div></div></section>
+<section id="past" class="lamp"><div class="in split"><div><h2>Then past the list</h2><p class="lead">Sana looks where no note points, and brings back what nobody wrote down.</p></div>
+<div class="ev"><span class="k">Total fee</span><div class="field"><b>-20.00</b></div><div class="row"><span>No note asked about the total.</span></div></div></div></section>
+<section id="call" class="call"><div class="in"><h2>Your call</h2><p class="lead">Approve, edit, reject or ask. The crew writes drafts only: nothing is filed until you decide.</p>
+<p class="try">Try it on the finding: Total fee -20.00</p><div class="cta" role="group" aria-label="Your call"><button type="button" class="btn gold" data-stamp="Approved">Approve</button><button type="button" class="btn" data-stamp="Sent back to edit">Edit</button><button type="button" class="btn" data-stamp="Rejected">Reject</button><button type="button" class="btn" data-stamp="Question asked">Ask</button></div><output id="stamp" role="status"></output></div></section>
+<section id="crew" class="lamp"><div class="in"><h2>The crew</h2><p class="lead">Each one has a character, a colour and one job.</p><ul class="crew"><li style="--c:#FF7F8F"><img src="media/director.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Farid</b><i>Director</i><p>Holds the plan and hands each service to a leader.</p></div></li><li style="--c:#BFD95B"><img src="media/leader.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Bonanza</b><i>Leader</i><p>Owns one service from first note to last report.</p></div></li><li style="--c:#DDB8FF"><img src="media/harvester.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Hamza</b><i>Harvester</i><p>Gathers the live facts first, so nobody tests from memory.</p></div></li><li style="--c:#FFA23A"><img src="media/tester.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Tariq</b><i>Tester</i><p>Proves each note on a fresh request, with evidence.</p></div></li><li style="--c:#7CA9F8"><img src="media/scavenger.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Sana</b><i>Scavenger</i><p>Looks where no note points.</p></div></li><li style="--c:#FFE229"><img src="media/judge.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Adil</b><i>Evidence Judge</i><p>Checks every picture again before it reaches you.</p></div></li><li style="--c:#8C80FF"><img src="media/scribe.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Katib</b><i>Scribe</i><p>Turns your approved decisions into drafts. Posts nothing.</p></div></li><li style="--c:#F76E7B"><img src="media/maintainer.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Wafi</b><i>Ticket Maintainer</i><p>Watches filed tickets and says which need a retest.</p></div></li><li style="--c:#CE79D2"><img src="media/regression.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>Hafiz</b><i>Regression Keeper</i><p>Reruns what failed when a new build lands.</p></div></li></ul></div></section>
+<section id="contact" class="end"><div class="in"><h2>Private, not a download</h2><p class="lead">NJ-QA is a Windows app around a crew of Claude Code agents. It speaks Arabic and English. To see it work, talk to Nader.</p>
+<div class="cta"><a class="btn gold" href="https://nj-burrito.github.io/">Contact Nader</a></div>
+<nj-signature></nj-signature></div></section>
+</main>
+<footer><span>NJ-QA by Nader Alzghoul (NJ-Burrito)</span><a href="https://nj-burrito.github.io/">Portfolio</a></footer>
+<script>(function(){
+"use strict";
+var T=9,quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function ease(k){k=k<0?0:k>1?1:k;return k*k*(3-2*k)}
+function S(svg){
+  var rtl=svg.getAttribute("data-rtl")==="1",q=function(s){return svg.querySelector(s)},
+    hole=q(".hole"),cone=q(".cone"),ring=q(".ring"),torch=q(".torch"),lit=q(".lit"),card=q(".card"),flash=q(".flash"),sana=q(".sana"),scrim=q(".scrim");
+  var mx=function(x){return rtl?900-x:x},P=[mx(748),790];
+  var K=[[0,330,206],[1.5,330,206],[2.1,430,206],[2.6,350,388],[3.1,470,690],[3.45,470,690],[4,300,570],[9,300,570]];
+  function at(t){for(var i=1;i<K.length;i++)if(t<=K[i][0]){var a=K[i-1],b=K[i],k=ease((t-a[0])/(b[0]-a[0]));return[a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]}return[300,570]}
+  function beam(x,y,on){
+    var dx=x-P[0],dy=y-P[1],a=Math.atan2(dy,dx),L=Math.hypot(dx,dy)||1,tx=P[0]+160*Math.cos(a),ty=P[1]+160*Math.sin(a),nx=-dy/L*165,ny=dx/L*165;
+    torch.setAttribute("transform","translate("+P[0]+" "+P[1]+") rotate("+a*180/Math.PI+")");
+    cone.setAttribute("d","M"+tx+" "+ty+"L"+(x+nx)+" "+(y+ny)+"L"+(x-nx)+" "+(y-ny)+"Z");
+    hole.setAttribute("cx",x);hole.setAttribute("cy",y);hole.setAttribute("rx",330*(.4+.6*on));hole.setAttribute("ry",165*(.4+.6*on));
+    lit.style.opacity=on;cone.style.opacity=.16*on;
+  }
+  function draw(r){ring.style.strokeDasharray="1";ring.style.strokeDashoffset=1-r;ring.style.opacity=r>0?1:0}
+  return{
+    render:function(t){
+      var p=at(t),on=ease((t-1)/.35)*(1-ease((t-8.4)/.5));
+      beam(mx(p[0]),p[1],on);
+      draw(ease((t-4.1)/.8)*(1-ease((t-8.4)/.4)));
+      flash.style.opacity=t>5.1&&t<5.6?.85*(1-(t-5.1)/.5):0;
+      var c=ease((t-5.2)/.3)*(1-ease((t-8.4)/.4)),s=.62+.38*ease((t-5.5)/.9);
+      card.style.opacity=c;scrim.style.opacity=.78*c;card.setAttribute("transform","translate("+450*(1-s)+" "+(430*(1-s)+(1-s)*(mx(300)-450)*0)+") scale("+s+")");
+      sana.setAttribute("y",690+4*Math.sin(t*2*Math.PI/3));
+    },
+    point:function(x,y){card.style.opacity=0;scrim.style.opacity=0;flash.style.opacity=0;beam(x,y,1);draw(Math.hypot(x-mx(243),y-571)<260?1:0)},
+    still:function(){beam(mx(300),570,1);draw(1);card.style.opacity=0;scrim.style.opacity=0;flash.style.opacity=0}
+  };
+}
+window.NJQA=S;
+var stage=document.getElementById("stage");if(!stage)return;
+var svg=stage.querySelector("svg"),sc=S(svg),btn=document.getElementById("pause"),acts=document.getElementById("stillacts");
+if(quiet){sc.still();btn.hidden=true;if(acts)acts.hidden=false}
+else{
+  var t=0,last=null,paused=false,hover=false,seen=true,raf=0;
+  var tick=function(now){raf=0;if(paused||hover||!seen||document.hidden){last=null;return}
+    if(last!==null)t=(t+Math.min(.1,(now-last)/1000))%T;last=now;sc.render(t);raf=requestAnimationFrame(tick)};
+  var go=function(){if(!raf)raf=requestAnimationFrame(tick)};
+  sc.render(0);go();
+  btn.addEventListener("click",function(){paused=!paused;btn.setAttribute("aria-pressed",paused);
+    btn.textContent=btn.getAttribute(paused?"data-play":"data-pause");go()});
+  svg.addEventListener("pointermove",function(e){if(e.pointerType!=="mouse"||paused)return;var m=svg.getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m);hover=true;sc.point(p.x,p.y)});
+  svg.addEventListener("pointerleave",function(){hover=false;go()});
+  document.addEventListener("visibilitychange",go);
+  new IntersectionObserver(function(es){seen=es[0].isIntersecting;go()}).observe(stage);
+}
+var lamps=document.querySelectorAll(".lamp");
+if(!quiet&&"IntersectionObserver" in window){document.documentElement.classList.add("dim");
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("lit");io.unobserve(e.target)}})},{rootMargin:"0px 0px -22% 0px",threshold:.2});
+  lamps.forEach(function(el){io.observe(el)})}
+var film=document.querySelector("video");
+if(film&&!quiet)new IntersectionObserver(function(es){if(es[0].isIntersecting)film.play().catch(function(){});else film.pause()},{threshold:.4}).observe(film);
+var out=document.getElementById("stamp");
+document.querySelectorAll("[data-stamp]").forEach(function(b){b.addEventListener("click",function(){out.textContent=b.getAttribute("data-stamp");
+  out.classList.remove("in");void out.offsetWidth;out.classList.add("in")})});
+})();</script>
+</body>
+</html>

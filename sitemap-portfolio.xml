@@ -30,6 +30,16 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nj-burrito.github.io/story-wrap/lost-property-office/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nj-burrito.github.io/story-wrap/lost-property-office/"/>
   </url>
+  <url><loc>https://nj-burrito.github.io/nj-qa/</loc><lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nj-burrito.github.io/nj-qa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nj-burrito.github.io/nj-qa/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nj-burrito.github.io/nj-qa/"/>
+  </url>
+  <url><loc>https://nj-burrito.github.io/nj-qa/ar/</loc><lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nj-burrito.github.io/nj-qa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nj-burrito.github.io/nj-qa/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nj-burrito.github.io/nj-qa/"/>
+  </url>
   <url><loc>https://nj-burrito.github.io/privacy/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://nj-burrito.github.io/terms/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
