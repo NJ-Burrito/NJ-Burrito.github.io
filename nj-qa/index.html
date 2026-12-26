@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Rb2+yXvlBc04kvzNFwSt8Qgmt4vx0RtBU5nFA8Jcr90='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-/rHpEdDObBBiO9EzhZbyFb4wzPl1JoPLCRkH5nzUPok='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NJ-QA: the crew that looks past your list</title>
@@ -242,7 +242,7 @@ else{
 var objs=[].slice.call(document.querySelectorAll("[data-lamp]")),hand=document.getElementById("hand"),cur=null,rest=null,anim=0,rtlp=document.documentElement.dir==="rtl";
 function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
 function step(){var r=cur.getBoundingClientRect(),W=document.documentElement.clientWidth,H=innerHeight,
-    to=[clamp((rtlp?r.left:r.right)+(rtlp?-34:34),104,W-88),clamp(r.bottom+58,104,H-50)];
+    to=[clamp((rtlp?r.left:r.right)+(rtlp?-34:34),104,W-104),clamp(r.bottom+58,104,H-50)];
   if(!rest)rest=to.slice();rest[0]+=(to[0]-rest[0])*.14;rest[1]+=(to[1]-rest[1])*.14;
   var a=Math.atan2(r.top+r.height/2-rest[1],r.left+r.width/2-rest[0]),h=hand.offsetHeight||72;
   hand.style.transform="translate("+(rest[0]-95)+"px,"+(rest[1]-h/2)+"px) rotate("+(a*180/Math.PI+170.5)+"deg)"+(rtlp?" scaleY(-1)":"");
