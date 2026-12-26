@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-8mNpu8FfEDb4DGRJpeUJ/qyOHyiHNUMp1w88zMA1jB4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-mdertjsI/lkqquIvBfYMUyPXftdHCTLWmdXWnsINFjc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NJ-QA: فريق يبحث فيما وراء قائمتك</title>
@@ -35,7 +35,7 @@
 @font-face{font-family:"NJ Serif Display";font-weight:400 700;font-display:swap;src:url("../../fonts/nj-serif-display.woff2") format("woff2")}
 @font-face{font-family:"NJ Sans";font-weight:200 900;font-display:swap;src:url("../../fonts/nj-sans.woff2") format("woff2")}
 @font-face{font-family:"NJ Mono";font-weight:200 800;font-display:swap;src:url("../media/nj-mono.woff2") format("woff2")}
-:root{--paper:url("../media/paper-lit.webp")}
+:root{--paper:url("../media/paper.webp")}
 :root{--night:#090F22;--glass:#10162A;--card:#192037;--line:#2B3452;--text:#E9E6DF;--muted:#B0B7CA;--gold:#D2A863;--cream:#F4ECD9;--ink:#0F1A38;--blue:#A9C6FF;--red:#C4372C;--pad:clamp(20px,5vw,72px);--e:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--night);color:var(--text);font:400 1.0625rem/1.65 "NJ Sans",system-ui,sans-serif;overflow-x:hidden}
@@ -48,7 +48,7 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}.brand img{width:52px;height:52px}
 .brand b{display:block;font:800 1.4rem/1.15 "NJ Sans";letter-spacing:.02em;color:var(--cream)}.brand small{display:block;font-size:.8rem;line-height:1.3;color:var(--muted);border-top:1px solid var(--gold);padding-top:2px}
 nav{display:flex;gap:4px}nav a{text-decoration:none;font-weight:600;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px}nav a:hover{background:var(--card)}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:24px;min-height:calc(100dvh - 90px);max-width:1680px;margin:0 auto;padding-inline-start:var(--pad)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:24px;min-height:calc(100dvh - 90px);padding-inline-start:var(--pad);overflow:hidden}
 h1{font-size:clamp(3rem,7.2vw,7rem);line-height:1.02;letter-spacing:-.01em}h1 span{display:block}
 [lang=ar] h1{letter-spacing:0;line-height:1.35}
 .sub{margin-top:26px;font-size:1.25rem;color:#C9D0E4;max-width:26em}
@@ -58,57 +58,66 @@ h1{font-size:clamp(3rem,7.2vw,7rem);line-height:1.02;letter-spacing:-.01em}h1 sp
 .btn:active{transform:scale(.97)}.btn:hover{background:var(--card)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#0B1530}.btn.gold:hover{background:#DCB578}
 .motto{margin-top:34px;color:var(--muted);font-weight:600}
 .scenewrap{min-width:0;position:relative}
-#stage{width:100%;aspect-ratio:1/1;max-height:calc(100dvh - 170px);overflow:hidden}
-.under{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px var(--pad) 16px 16px}
+#stage{width:100%;aspect-ratio:10/9;max-height:calc(100dvh - 170px);overflow:hidden}
+.under{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px var(--pad) 16px 16px}
 .under p{color:var(--blue);font-weight:600}.under .btn{min-height:44px;padding:0 16px;font-size:.9rem;border-width:1px}
 #stillacts{display:flex;gap:10px;flex-wrap:wrap;width:100%}#stillacts[hidden],#pause[hidden]{display:none}
 #stillacts span{border:1px solid #7681A0;border-radius:8px;padding:6px 18px;font-weight:700}#stillacts span:first-child{background:var(--gold);border-color:var(--gold);color:#0B1530}
-section{padding:clamp(72px,11vw,150px) var(--pad);position:relative}
+section{padding:clamp(44px,6.5vw,88px) var(--pad);position:relative}
 .in{max-width:1180px;margin:0 auto}
 h2{font-size:clamp(2.1rem,4.6vw,4rem);line-height:1.1}[lang=ar] h2{line-height:1.45}
 .lead{margin-top:16px;color:#C9D0E4;font-size:1.2rem;max-width:36em}
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
-.lamp{isolation:isolate}.lamp::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(46% 52% at var(--lx,70%) 50%,rgba(255,231,174,.13),transparent 70%);opacity:1;transition:opacity .3s var(--e)}
-[dir=rtl] .lamp::before{--lx:30%}.dim .lamp:not(.lit)::before{opacity:0}
-.sheet{list-style:none;display:grid;gap:14px}
-.sheet li{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--cream);color:var(--ink);padding:20px 24px;border-radius:6px;font-weight:600;font-size:1.15rem;transition:background-color .3s var(--e),color .3s var(--e)}
-.dim .lamp:not(.lit) .sheet li{background:#131B33;color:#9CA6C4}
-.sheet li:nth-child(2){transition-delay:.12s}.sheet li:nth-child(3){transition-delay:.24s}
-.v{font-size:.9rem;font-weight:800;white-space:nowrap;border:2px solid currentColor;border-radius:99px;padding:2px 14px}.sheet .v.ok{color:#2E5E1F}.sheet .v.no,.ev .v{color:#A72A20}.dim .lamp:not(.lit) .sheet .v{color:inherit}
-.film{margin-top:44px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1040/600;background:var(--glass)}.film video{width:100%;height:100%}
-.flow{list-style:none;display:flex;gap:0;margin-top:52px;direction:ltr;counter-reset:s}
+#long{position:relative;isolation:isolate;overflow:hidden}
+#spot{position:absolute;inset:0;z-index:-1;pointer-events:none;background:#D89B55 var(--paper);background-blend-mode:multiply;opacity:0;-webkit-mask-image:radial-gradient(ellipse var(--rx,300px) var(--ry,200px) at var(--x,50%) var(--y,0),#000 40%,rgba(0,0,0,.5) 68%,transparent 100%);mask-image:radial-gradient(ellipse var(--rx,300px) var(--ry,200px) at var(--x,50%) var(--y,0),#000 40%,rgba(0,0,0,.5) 68%,transparent 100%)}
+.dim #spot{opacity:.9}
+#hand{position:absolute;top:0;left:0;width:190px;z-index:1;pointer-events:none;display:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
+.dim #hand{display:block}@media(max-width:960px){.dim #hand{display:none}}
+[data-lamp]{background:#F4E3BD var(--paper);color:var(--ink);border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.45);position:relative;z-index:0;transition:background-color .3s var(--e),color .3s var(--e)}
+.dim [data-lamp]:not(.lit){background:#141D36;color:#AAB3CF;box-shadow:none}
+.sheet{list-style:none;padding:10px 26px}
+.sheet li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:700;font-size:1.15rem}.sheet li+li{border-top:1px solid rgba(100,110,140,.45)}
+.v{font-size:.9rem;font-weight:800;white-space:nowrap;border:2px solid currentColor;border-radius:99px;padding:2px 14px}.sheet .v.ok{color:#234A17}.sheet .v.no,.ev .v{color:#8E1F17}.dim [data-lamp]:not(.lit) .v{color:inherit}
+.film{margin-top:26px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1040/600;background:var(--glass)}.film video{width:100%;height:100%}
+.flow{list-style:none;display:flex;gap:0;margin-top:26px;padding:24px 8px 18px;direction:ltr;counter-reset:s}
 .flow li{flex:1;text-align:center;position:relative;padding-top:54px;font-weight:700;unicode-bidi:plaintext}
-.flow li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:calc(50% - 20px);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#0B1530;z-index:1;font-weight:800;transition:background-color .3s}
-.flow li+li::after{content:"";position:absolute;top:19px;right:calc(50% + 24px);width:calc(100% - 48px);height:2px;background:var(--gold);transform-origin:left;transition:transform .3s var(--e)}
-.dim .lamp:not(.lit) .flow li+li::after{transform:scaleX(0)}.flow li:nth-child(3)::after{transition-delay:.25s}.flow li:nth-child(4)::after{transition-delay:.5s}
-[dir=rtl] .ev .field{text-align:right}
-.ev{background:#F4ECD9 var(--paper,none);color:var(--ink);border-radius:14px;padding:clamp(22px,4vw,44px)}
-.ev label,.ev .k{display:block;color:#3E4967;font-size:1.05rem;margin-bottom:8px}
-.ev .field{position:relative;border:2px solid var(--ink);border-radius:4px;background:#FFFDF6;padding:14px 22px;font:600 clamp(2rem,4.6vw,3.6rem)/1.3 "NJ Mono",monospace;direction:ltr}
+.flow li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:calc(50% - 20px);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#F4ECD9;z-index:1;font-weight:800}.dim .flow:not(.lit) li::before{background:var(--gold);color:#0B1530}
+.flow li+li::after{content:"";position:absolute;top:19px;right:calc(50% + 24px);width:calc(100% - 48px);height:2px;background:currentColor}
+.ev{padding:clamp(22px,3vw,36px)}
+.ev .k{display:block;font-size:1.05rem;margin-bottom:8px}
+.ev .field{position:relative;border:2px solid currentColor;border-radius:4px;padding:12px 22px;font:600 clamp(2rem,4.6vw,3.6rem)/1.3 "NJ Mono",monospace;direction:ltr}
 .ev .field b{font:inherit;display:inline-block;position:relative;padding:0 .2em}
 .ev .field b::after{content:"";position:absolute;inset:-.08em -.1em;border:6px solid var(--red);border-radius:50%;transform:rotate(-2deg);transition:opacity .3s .3s,transform .3s var(--e) .3s}
-.dim .lamp:not(.lit) .ev .field b::after{opacity:0;transform:rotate(-2deg) scale(1.35)}
+.dim .ev:not(.lit) .field b::after{opacity:0;transform:rotate(-2deg) scale(1.35)}
 .ev .row{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-top:20px;font-weight:700}
-.call{background:var(--cream);color:var(--ink)}.call :focus-visible{outline-color:var(--ink)}.call h2{color:var(--ink)}.call .lead{color:#3E4967}
+.call{background:#F4E3BD var(--paper);color:var(--ink)}.call :focus-visible{outline-color:var(--ink)}.call h2{color:var(--ink)}.call .lead{color:#2F3856}
 .call .btn{border-color:#666E88;color:var(--ink)}.call .btn:hover{background:#E8DABB}.call .btn.gold{background:#7D5220;border-color:#7D5220;color:#FFF7E3}.call .btn.gold:hover{background:#65411A}
-.call .try{margin-top:36px;font-weight:700}.call .cta{margin-top:12px}
-#stamp{display:block;min-height:2.6em;margin-top:22px;font:800 1.7rem/1.5 "NJ Serif Display";color:#1F6B45}
-#stamp.in{animation:stamp .28s var(--e)}@keyframes stamp{from{transform:scale(1.25);opacity:0}}
+.review{background:#FFFCF3;border-radius:12px;box-shadow:0 30px 70px rgba(80,50,10,.28);padding:clamp(20px,3vw,34px);color:var(--ink)}
+.review .field{font:600 clamp(2rem,4vw,3.2rem)/1.3 "NJ Mono",monospace;direction:ltr;border:2px solid var(--ink);border-radius:4px;padding:10px 20px;margin-top:6px}
+[dir=rtl] .review .field{text-align:right}
+.review .field b{font:inherit;display:inline-block;position:relative;padding:0 .2em}.review .field b::after{content:"";position:absolute;inset:-.08em -.1em;border:6px solid var(--red);border-radius:50%;transform:rotate(-2deg)}
+.review .what{font-weight:800;font-size:1.3rem;margin-top:18px}
+.review .who{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:12px;color:#3E4967}.review .who span{display:flex;align-items:center;gap:8px}.review .who img{width:44px;height:44px}
+.review .cta{margin-top:22px;gap:10px}
+#stamp{display:block;min-height:1.9em;margin-top:14px;font-weight:800;font-size:1.15rem;color:#1F5C3C}
+.filmbar{display:flex;justify-content:flex-end;margin-top:10px}.filmbar .btn{min-height:44px;padding:0 16px;font-size:.9rem;border-width:1px}
 .crew{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px;margin-top:52px}
 .crew li{display:flex;gap:18px;align-items:center}.crew img{width:96px;height:96px;flex:none}.crew b{display:block;font-size:1.2rem;color:var(--c)}.crew i{font-style:normal;font-size:.95rem;font-weight:700;color:var(--cream)}.crew p{color:var(--muted);font-size:.98rem;line-height:1.55}[lang=ar] .crew p{line-height:1.8}
 .end{text-align:center}.end .lead{margin-inline:auto}.end .cta{justify-content:center}
 nj-signature{display:block;width:220px;margin:52px auto 0;color:var(--cream)}
 footer{border-top:1px solid var(--line);padding:28px var(--pad);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted)}footer a{min-height:44px;display:inline-flex;align-items:center}
-@media(max-width:960px){.hero{grid-template-columns:1fr;padding-inline-start:0;min-height:0}.hero>div:first-child{padding:12px var(--pad) 0}#stage{max-height:none;max-width:680px;margin:0 auto}.hero{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero>div:first-child{display:contents}.hero>div:first-child>*{order:3;margin-inline:var(--pad);align-self:flex-start;max-width:calc(100% - 2*var(--pad))}.hero>div:first-child>h1{order:1;margin-top:8px}.hero>div:first-child>.cta{margin-top:26px}.scenewrap{order:2;margin-top:20px}.under{padding-bottom:0}.under{padding-inline:var(--pad)}.split{grid-template-columns:1fr}.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.hero{grid-template-columns:1fr;padding-inline-start:0;min-height:0}.hero>div:first-child{padding:12px var(--pad) 0}#stage{max-height:none;max-width:680px;margin:0 auto}.hero{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero>div:first-child{display:contents}.hero>div:first-child>*{order:3;margin-inline:var(--pad);align-self:flex-start;max-width:calc(100% - 2*var(--pad))}.hero>div:first-child>h1{order:1;margin-top:0;font-size:clamp(2.6rem,11vw,5rem)}[lang=ar] .hero>div:first-child>h1{line-height:1.25}.hero>div:first-child>.cta{margin-top:26px}.scenewrap{order:2;margin-top:4px}header{padding-block:10px}.under{padding-bottom:0}.under{padding-inline:var(--pad)}.split{grid-template-columns:1fr}.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.crew{grid-template-columns:1fr}.flow{flex-wrap:wrap;row-gap:24px}.flow li{flex:0 0 50%}.flow li:nth-child(3)::after{display:none}nav a.how{display:none}.sheet li{padding:16px;font-size:1.05rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .scene{display:block;width:100%;height:100%;overflow:visible}
-.scene .lb{font:400 34px "NJ Sans",sans-serif;fill:#6F7EAE}.scene .vm{font:600 70px "NJ Mono","NJ Sans",monospace;fill:#4A5C92}.scene .va{font:700 62px "NJ Sans",sans-serif;fill:#4A5C92}
-.scene .bx{fill:none;stroke:#3A4A78;stroke-width:3}
-.scene .on .lb,.scene .lb.dk{fill:#3E4967}.scene .on .vm,.scene .on .va,.scene .card .vm{fill:#0F1A38}.scene .on .bx{fill:#FFFDF6;stroke:#0F1A38}
-.scene .ring{fill:none;stroke:#C4372C;stroke-width:10;stroke-linecap:round}
-.scene .ct{font:700 52px "NJ Serif Display",serif;fill:#0F1A38}.scene .bt{font:700 30px "NJ Sans",sans-serif}
-.scene .lit,.scene .torch{pointer-events:none}
+.scene .lb{font:700 34px "NJ Sans",sans-serif}.scene .vm{font:600 68px "NJ Mono","NJ Sans",monospace}.scene .va{font:700 60px "NJ Sans",sans-serif}
+.scene .bx{fill:none;stroke-width:2.5}
+.scene .off{opacity:.3}.scene .off text{fill:#8FA3D0}.scene .off .bx{stroke:#8FA3D0}
+.scene .on text,.scene .card .vm{fill:#10162A}.scene .on .lb,.scene .lb.dk{fill:#1E2744}.scene .on .bx{stroke:#2A3152}
+.scene .on{opacity:.94}.scene .warm{mix-blend-mode:multiply}
+.scene .ring{fill:none;stroke:#B8332A;stroke-width:9;stroke-linecap:round}
+.scene .ct{font:700 54px "NJ Serif Display",serif;fill:#0F1A38}.scene .bt{font:700 31px "NJ Sans",sans-serif}
+.scene .lit,.scene .torch,.scene .haze{pointer-events:none}
 </style>
 <script src="../../nj-signature.js" defer></script>
 </head>
@@ -128,24 +137,31 @@ footer{border-top:1px solid var(--line);padding:28px var(--pad);display:flex;jus
 <p class="motto">الفريق يجد، وأنت تقرّر.</p>
 </div>
 <div class="scenewrap">
-<div id="stage"><svg class="scene" viewBox="0 0 900 900" data-rtl="1" role="img" aria-label="استمارة في العتمة. يمر ضوء المصباح على اسم المتجر والتاريخ، ثم يقف على رسوم كلية بقيمة سالب 20.00 ويحيطها بدائرة حمراء. بعدها أربعة خيارات: اعتماد، تعديل، رفض، سؤال." preserveAspectRatio="xMaxYMid meet">
-<defs><radialGradient id="hg"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<mask id="hm" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1100" height="1100"><ellipse class="hole" cx="570" cy="554" rx="330" ry="165" fill="url(#hg)"/></mask></defs>
-<g class="dark"><image href="../media/paper-dark.webp" width="900" height="900"/><g class="off"><text class="lb" x="840" y="130" direction="rtl">اسم المتجر</text><rect class="bx" x="-660" y="150" width="1500" height="112" rx="4"/><text class="va" x="804" y="230" direction="rtl">متجر تجريبي</text><text class="lb" x="840" y="312" direction="rtl">الرخصة سارية حتى</text><rect class="bx" x="-660" y="332" width="1500" height="112" rx="4"/><text class="vm" x="804" y="412" direction="ltr" text-anchor="end">2027-08-30</text><text class="lb" x="840" y="494" direction="rtl">الرسوم الكلية</text><rect class="bx" x="-660" y="514" width="1500" height="112" rx="4"/><text class="vm" x="804" y="594" direction="ltr" text-anchor="end">-20.00</text><text class="lb" x="840" y="676" direction="rtl">عدد الفروع</text><rect class="bx" x="-660" y="696" width="1500" height="112" rx="4"/><text class="vm" x="804" y="776" direction="ltr" text-anchor="end">2</text></g></g>
-<path class="cone" fill="#FFE7AE" opacity=".16"/>
-<g class="lit" mask="url(#hm)"><rect x="-500" y="-100" width="1900" height="1100" fill="#F8E8C6"/><image href="../media/paper-lit.webp" width="900" height="900"/><g class="on"><text class="lb" x="840" y="130" direction="rtl">اسم المتجر</text><rect class="bx" x="-660" y="150" width="1500" height="112" rx="4"/><text class="va" x="804" y="230" direction="rtl">متجر تجريبي</text><text class="lb" x="840" y="312" direction="rtl">الرخصة سارية حتى</text><rect class="bx" x="-660" y="332" width="1500" height="112" rx="4"/><text class="vm" x="804" y="412" direction="ltr" text-anchor="end">2027-08-30</text><text class="lb" x="840" y="494" direction="rtl">الرسوم الكلية</text><rect class="bx" x="-660" y="514" width="1500" height="112" rx="4"/><text class="vm" x="804" y="594" direction="ltr" text-anchor="end">-20.00</text><text class="lb" x="840" y="676" direction="rtl">عدد الفروع</text><rect class="bx" x="-660" y="696" width="1500" height="112" rx="4"/><text class="vm" x="804" y="776" direction="ltr" text-anchor="end">2</text></g></g>
-<ellipse class="ring" cx="657" cy="571" rx="178" ry="60" pathLength="1" transform="rotate(-2 657 571)"/>
-<g class="torch" transform="translate(152 790) rotate(-40)"><g transform="translate(10 0) scale(1 -1) rotate(170.5)"><image href="../media/torch.webp" x="-150" y="-55.1" width="300" height="110.2"/></g></g>
-<image class="sana" href="../media/scavenger.svg" x="10" y="690" width="210" height="210"/>
-<ellipse class="flash" cx="570" cy="571" rx="460" ry="280" fill="url(#hg)" opacity="0"/>
-<rect class="scrim" x="-800" y="-200" width="2500" height="1300" fill="#090F22" opacity="0"/>
-<g class="card" opacity="0"><rect x="30" y="170" width="840" height="520" rx="18" fill="#F8F6EF"/>
-<text class="ct" x="450" y="250" text-anchor="middle">القرار لك</text>
-<rect x="88" y="290" width="724" height="236" rx="8" fill="#fffdf6" stroke="#C3BCAA"/>
-<text class="lb dk" x="450" y="354" text-anchor="middle">الرسوم الكلية</text>
-<text class="vm" x="450" y="458" text-anchor="middle" direction="ltr">-20.00</text>
-<ellipse cx="450" cy="434" rx="178" ry="60" fill="none" stroke="#C4372C" stroke-width="10"/>
-<g transform="translate(0 572)"><g><rect x="640" y="0" width="172" height="78" rx="10" fill="#D2A863" stroke="#D2A863" stroke-width="2"/><text class="bt" x="726" y="50" text-anchor="middle" fill="#0B1530">اعتماد</text></g><g><rect x="452" y="0" width="172" height="78" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="538" y="50" text-anchor="middle" fill="#F1ECE2">تعديل</text></g><g><rect x="264" y="0" width="172" height="78" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="350" y="50" text-anchor="middle" fill="#F1ECE2">رفض</text></g><g><rect x="76" y="0" width="172" height="78" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="162" y="50" text-anchor="middle" fill="#F1ECE2">سؤال</text></g></g></g>
+<div id="stage"><svg class="scene" viewBox="0 0 1000 900" data-rtl="1" role="img" aria-label="استمارة في العتمة. يمر ضوء المصباح على اسم المتجر والتاريخ، ثم يقف على رسوم كلية بقيمة سالب 20.00 ويحيطها بدائرة حمراء. بعدها أربعة خيارات: اعتماد، تعديل، رفض، سؤال." preserveAspectRatio="xMaxYMid meet">
+<defs><radialGradient id="hg" cx=".5" cy=".5" r=".5" fx=".32" fy=".5"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff" stop-opacity=".97"/><stop offset=".66" stop-color="#fff" stop-opacity=".7"/><stop offset=".84" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="hw" cx=".5" cy=".5" r=".5" fx=".32" fy=".5"><stop offset="0" stop-color="#fffaf0"/><stop offset=".45" stop-color="#ffefcf"/><stop offset=".75" stop-color="#e7ad62"/><stop offset="1" stop-color="#8a5526"/></radialGradient>
+<radialGradient id="hh"><stop offset="0" stop-color="#FFD9A0" stop-opacity=".55"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></radialGradient>
+<linearGradient id="hl" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".2" stop-color="#fff"/></linearGradient>
+<mask id="hf" maskUnits="userSpaceOnUse" x="-600" y="0" width="2200" height="900"><rect x="-500" y="0" width="1500" height="900" fill="url(#hl)"/><rect x="-600" y="700" width="2200" height="200" fill="url(#hb)"/></mask>
+<linearGradient id="hb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".92" stop-color="#000"/></linearGradient>
+<mask id="hm" maskUnits="userSpaceOnUse" x="-600" y="-200" width="2200" height="1300"><ellipse class="hole" cx="630" cy="600" rx="430" ry="225" fill="url(#hg)"/></mask></defs>
+<g mask="url(#hf)"><image transform="translate(1000 0) scale(-1 1)" href="../media/sheet-dark.webp" width="1500" height="844" y="27" />
+<g class="off" transform="matrix(1 .117 -.144 1 989 151)"><text class="lb" x="-80" y="79" direction="rtl">اسم المتجر</text><rect class="bx" x="-700" y="95" width="620" height="100" rx="3"/><text class="va" x="-108" y="168" direction="rtl">متجر تجريبي</text><text class="lb" x="-80" y="249" direction="rtl">الرخصة سارية حتى</text><rect class="bx" x="-700" y="265" width="620" height="100" rx="3"/><text class="vm" x="-108" y="338" direction="ltr" text-anchor="end">2027-08-30</text><text class="lb" x="-80" y="419" direction="rtl">الرسوم الكلية</text><rect class="bx" x="-700" y="435" width="620" height="100" rx="3"/><text class="vm" x="-108" y="508" direction="ltr" text-anchor="end">-20.00</text><text class="lb" x="-80" y="589" direction="rtl">عدد الفروع</text><rect class="bx" x="-700" y="605" width="620" height="100" rx="3"/><text class="vm" x="-108" y="678" direction="ltr" text-anchor="end">2</text></g>
+<g class="lit" mask="url(#hm)"><image transform="translate(1000 0) scale(-1 1)" href="../media/sheet-lit.webp" width="1500" height="844" y="27" /><ellipse class="warm" cx="630" cy="600" rx="430" ry="225" fill="url(#hw)"/>
+<g class="on" transform="matrix(1 .117 -.144 1 989 151)"><text class="lb" x="-80" y="79" direction="rtl">اسم المتجر</text><rect class="bx" x="-700" y="95" width="620" height="100" rx="3"/><text class="va" x="-108" y="168" direction="rtl">متجر تجريبي</text><text class="lb" x="-80" y="249" direction="rtl">الرخصة سارية حتى</text><rect class="bx" x="-700" y="265" width="620" height="100" rx="3"/><text class="vm" x="-108" y="338" direction="ltr" text-anchor="end">2027-08-30</text><text class="lb" x="-80" y="419" direction="rtl">الرسوم الكلية</text><rect class="bx" x="-700" y="435" width="620" height="100" rx="3"/><text class="vm" x="-108" y="508" direction="ltr" text-anchor="end">-20.00</text><text class="lb" x="-80" y="589" direction="rtl">عدد الفروع</text><rect class="bx" x="-700" y="605" width="620" height="100" rx="3"/><text class="vm" x="-108" y="678" direction="ltr" text-anchor="end">2</text></g></g></g>
+<g transform="matrix(1 .117 -.144 1 989 151)"><ellipse class="ring" cx="-235" cy="486" rx="172" ry="60" pathLength="1" transform="rotate(-2 -235 486)"/></g>
+<circle class="haze" r="95" fill="url(#hh)"/>
+<g class="torch" transform="translate(275 815) rotate(-35)"><g transform="translate(55 0) scale(1 -1) rotate(170.5)"><image href="../media/torch.webp" x="-180" y="-66.1" width="360" height="132.2"/></g></g>
+<image class="sana" href="../media/scavenger.svg" x="5" y="655" width="180" height="180"/>
+<ellipse class="flash" cx="630" cy="600" rx="520" ry="320" fill="url(#hh)" opacity="0"/>
+<rect class="scrim" x="-900" y="-300" width="2800" height="1500" fill="#090F22" opacity="0"/>
+<g class="card" opacity="0"><rect x="60" y="150" width="880" height="540" rx="18" fill="#F8F6EF"/>
+<text class="ct" x="500" y="232" text-anchor="middle">القرار لك</text>
+<rect x="108" y="272" width="784" height="248" rx="8" fill="#fffdf6" stroke="#C3BCAA"/>
+<text class="lb dk" x="500" y="338" text-anchor="middle">الرسوم الكلية</text>
+<text class="vm" x="500" y="446" text-anchor="middle" direction="ltr">-20.00</text>
+<ellipse cx="500" cy="422" rx="178" ry="60" fill="none" stroke="#C4372C" stroke-width="10"/>
+<g transform="translate(0 564)"><g><rect x="708" y="0" width="184" height="80" rx="10" fill="#D2A863" stroke="#D2A863" stroke-width="2"/><text class="bt" x="800" y="51" text-anchor="middle" fill="#0B1530">اعتماد</text></g><g><rect x="508" y="0" width="184" height="80" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="600" y="51" text-anchor="middle" fill="#F1ECE2">تعديل</text></g><g><rect x="308" y="0" width="184" height="80" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="400" y="51" text-anchor="middle" fill="#F1ECE2">رفض</text></g><g><rect x="108" y="0" width="184" height="80" rx="10" fill="#10162A" stroke="#7681A0" stroke-width="2"/><text class="bt" x="200" y="51" text-anchor="middle" fill="#F1ECE2">سؤال</text></g></g></g>
 </svg></div>
 <div class="under"><p>سناء تبحث حيث لا تشير أي ملاحظة.</p><button type="button" class="btn" id="pause" aria-pressed="false" data-pause="أوقف المشهد" data-play="شغّل المشهد">أوقف المشهد</button>
 <div id="stillacts" hidden aria-hidden="true"><span>اعتماد</span><span>تعديل</span><span>رفض</span><span>سؤال</span></div></div>
@@ -153,17 +169,22 @@ footer{border-top:1px solid var(--line);padding:28px var(--pad);display:flex;jus
 </div>
 <section id="how"><div class="in">
 <h2>يعمل خلف نافذتك</h2><p class="lead">الفريق يختبر في نوافذه الخاصة وأنت تتابع عملك. وحين يجهز شيء، يصلك دليله.</p>
-<div class="film"><video muted loop playsinline controls preload="none" width="1040" height="600" poster="../media/hero-ar.webp" aria-label="فيلم قصير للفريق: المختبِر يملأ طلب تصريح تجريبيًا، فتُقبل رخصة منتهية، ويُحاط التاريخ بدائرة، ثم يُطلب قرارك."><source src="../media/hero-ar.webm" type="video/webm"><source src="../media/hero-ar.mp4" type="video/mp4"></video></div>
+<div class="film"><video muted loop playsinline preload="none" width="1040" height="600" poster="../media/hero-ar.webp" aria-label="فيلم قصير للفريق: المختبِر يملأ طلب تصريح تجريبيًا، فتُقبل رخصة منتهية، ويُحاط التاريخ بدائرة، ثم يُطلب قرارك."><source src="../media/hero-ar.webm" type="video/webm"><source src="../media/hero-ar.mp4" type="video/mp4"></video></div>
+<div class="filmbar"><button type="button" class="btn" id="filmbtn" aria-pressed="false" data-pause="أوقف الفيلم" data-play="شغّل الفيلم">شغّل الفيلم</button></div>
 </div></section>
-<section id="notes" class="lamp"><div class="in split"><div><h2>أولًا: ملاحظاتك</h2><p class="lead">كل ملاحظة تأخذ حكمًا، وكل حكم معه صورة من الشاشة الحية.</p></div><ul class="sheet"><li><span>اسم المتجر مطلوب</span><span class="v ok">أُصلحت</span></li><li><span>يُرفض التاريخ المنتهي</span><span class="v no">لم تُصلح</span></li><li><span>حقل الفروع يقبل الأرقام فقط</span><span class="v ok">أُصلحت</span></li></ul></div></section>
-<section id="gather" class="lamp"><div class="in"><h2>نجمع الحقائق أولًا</h2><p class="lead">قبل أن يبدأ الاختبار، يقرأ حمزة مسار العمل الحي خلف الاستمارة: من يستلم الطلب، وماذا يحدث بعده.</p><ol class="flow"><li>مقدّم الطلب</li><li>الموظف</li><li>المدير</li><li>تمت الموافقة</li></ol></div></section>
-<section id="prove" class="lamp"><div class="in split"><div><h2>ثم نثبت</h2><p class="lead">الحكم بلا صورة لا يُحسب. المختبِر يحيط القيمة نفسها بدائرة، وعادل يعيد فحص الصورة قبل أن تراها.</p></div>
-<div class="ev"><span class="k">الرخصة سارية حتى</span><div class="field"><b>2025-03-31</b></div><div class="row"><span>يُرفض التاريخ المنتهي</span><span class="v">لم تُصلح</span></div></div></div></section>
-<section id="past" class="lamp"><div class="in split"><div><h2>ثم ما وراء القائمة</h2><p class="lead">سناء تبحث حيث لا تشير أي ملاحظة، وتعود بما لم يكتبه أحد.</p></div>
-<div class="ev"><span class="k">الرسوم الكلية</span><div class="field"><b>-20.00</b></div><div class="row"><span>لا توجد ملاحظة تسأل عن المجموع.</span></div></div></div></section>
-<section id="call" class="call"><div class="in"><h2>القرار لك</h2><p class="lead">اعتماد أو تعديل أو رفض أو سؤال. الفريق يكتب مسودات فقط، ولا يُرفع شيء قبل قرارك.</p>
-<p class="try">جرّب على هذه النتيجة: الرسوم الكلية <bdi dir="ltr">-20.00</bdi></p><div class="cta" role="group" aria-label="القرار لك"><button type="button" class="btn gold" data-stamp="تم الاعتماد">اعتماد</button><button type="button" class="btn" data-stamp="أُعيدت للتعديل">تعديل</button><button type="button" class="btn" data-stamp="مرفوضة">رفض</button><button type="button" class="btn" data-stamp="أُرسل السؤال">سؤال</button></div><output id="stamp" role="status"></output></div></section>
-<section id="crew" class="lamp"><div class="in"><h2>الفريق</h2><p class="lead">لكل واحد شخصية ولون ومهمة واحدة.</p><ul class="crew"><li style="--c:#FF7F8F"><img src="../media/director.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>فريد</b><i>المدير</i><p>يحمل الخطة ويسلّم كل خدمة لقائدها.</p></div></li><li style="--c:#BFD95B"><img src="../media/leader.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>بونانزا</b><i>قائدة الخدمة</i><p>تتولى خدمة من أول ملاحظة إلى آخر تقرير.</p></div></li><li style="--c:#DDB8FF"><img src="../media/harvester.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>حمزة</b><i>الحاصد</i><p>يجمع الحقائق الحية أولًا كي لا يختبر أحد من الذاكرة.</p></div></li><li style="--c:#FFA23A"><img src="../media/tester.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>طارق</b><i>المُختبِر</i><p>يثبت كل ملاحظة على طلب جديد، مع الدليل.</p></div></li><li style="--c:#7CA9F8"><img src="../media/scavenger.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>سناء</b><i>المنقّبة</i><p>تبحث حيث لا تشير أي ملاحظة.</p></div></li><li style="--c:#FFE229"><img src="../media/judge.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>عادل</b><i>قاضي الأدلة</i><p>يعيد فحص كل صورة قبل أن تصلك.</p></div></li><li style="--c:#8C80FF"><img src="../media/scribe.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>كاتب</b><i>الكاتب</i><p>يحوّل قراراتك المعتمدة إلى مسودات، ولا ينشر شيئًا.</p></div></li><li style="--c:#F76E7B"><img src="../media/maintainer.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>وافي</b><i>متابع البلاغات</i><p>يتابع البلاغات ويقول أيها يحتاج إعادة اختبار.</p></div></li><li style="--c:#CE79D2"><img src="../media/regression.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>حافظ</b><i>حافظ الإعادة</i><p>يعيد ما فشل حين يصل إصدار جديد.</p></div></li></ul></div></section>
+<div id="long"><div id="spot" aria-hidden="true"></div><img id="hand" src="../media/torch.webp" alt="" loading="lazy">
+<section id="notes"><div class="in split"><div><h2>أولًا: ملاحظاتك</h2><p class="lead">كل ملاحظة تأخذ حكمًا، وكل حكم معه صورة من الشاشة الحية.</p></div><ul class="sheet" data-lamp><li><span>اسم المتجر مطلوب</span><span class="v ok">أُصلحت</span></li><li><span>يُرفض التاريخ المنتهي</span><span class="v no">لم تُصلح</span></li><li><span>حقل الفروع يقبل الأرقام فقط</span><span class="v ok">أُصلحت</span></li></ul></div></section>
+<section id="gather"><div class="in"><h2>نجمع الحقائق أولًا</h2><p class="lead">قبل أن يبدأ الاختبار، يقرأ حمزة مسار العمل الحي خلف الاستمارة: من يستلم الطلب، وماذا يحدث بعده.</p><ol class="flow" data-lamp><li>مقدّم الطلب</li><li>الموظف</li><li>المدير</li><li>تمت الموافقة</li></ol></div></section>
+<section id="prove"><div class="in split"><div><h2>ثم نثبت</h2><p class="lead">الحكم بلا صورة لا يُحسب. المختبِر يحيط القيمة نفسها بدائرة، وعادل يعيد فحص الصورة قبل أن تراها.</p></div>
+<div class="ev" data-lamp><span class="k">الرخصة سارية حتى</span><div class="field"><b>2025-03-31</b></div><div class="row"><span>يُرفض التاريخ المنتهي</span><span class="v">لم تُصلح</span></div></div></div></section>
+<section id="past"><div class="in split"><div><h2>ثم ما وراء القائمة</h2><p class="lead">سناء تبحث حيث لا تشير أي ملاحظة، وتعود بما لم يكتبه أحد.</p></div>
+<div class="ev" data-lamp><span class="k">الرسوم الكلية</span><div class="field"><b>-20.00</b></div><div class="row"><span>لا توجد ملاحظة تسأل عن المجموع.</span></div></div></div></section>
+</div>
+<section id="call" class="call"><div class="in split"><div><h2>القرار لك</h2><p class="lead">اعتماد أو تعديل أو رفض أو سؤال. الفريق يكتب مسودات فقط، ولا يُرفع شيء قبل قرارك.</p></div>
+<article class="review"><span>الرسوم الكلية</span><div class="field"><b>-20.00</b></div><p class="what">الرسوم الكلية أقل من صفر.</p>
+<p class="who"><span><img src="../media/scavenger.svg" width="44" height="44" alt="" loading="lazy">وجدتها سناء</span><span><img src="../media/judge.svg" width="44" height="44" alt="" loading="lazy">فحصها عادل</span></p>
+<div class="cta" role="group" aria-label="القرار لك"><button type="button" class="btn gold" data-stamp="تم الاعتماد. كاتب يجهّز المسودة.">اعتماد</button><button type="button" class="btn" data-stamp="أُعيدت للتعديل.">تعديل</button><button type="button" class="btn" data-stamp="رُفضت، ولن يُرفع شيء.">رفض</button><button type="button" class="btn" data-stamp="سؤالك وصل إلى الفريق.">سؤال</button></div><output id="stamp" role="status"></output></article></div></section>
+<section id="crew"><div class="in"><h2>الفريق</h2><p class="lead">لكل واحد شخصية ولون ومهمة واحدة.</p><ul class="crew"><li style="--c:#FF7F8F"><img src="../media/director.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>فريد</b><i>المدير</i><p>يحمل الخطة ويسلّم كل خدمة لقائدها.</p></div></li><li style="--c:#BFD95B"><img src="../media/leader.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>بونانزا</b><i>قائدة الخدمة</i><p>تتولى خدمة من أول ملاحظة إلى آخر تقرير.</p></div></li><li style="--c:#DDB8FF"><img src="../media/harvester.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>حمزة</b><i>الحاصد</i><p>يجمع الحقائق الحية أولًا كي لا يختبر أحد من الذاكرة.</p></div></li><li style="--c:#FFA23A"><img src="../media/tester.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>طارق</b><i>المُختبِر</i><p>يثبت كل ملاحظة على طلب جديد، مع الدليل.</p></div></li><li style="--c:#7CA9F8"><img src="../media/scavenger.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>سناء</b><i>المنقّبة</i><p>تبحث حيث لا تشير أي ملاحظة.</p></div></li><li style="--c:#FFE229"><img src="../media/judge.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>عادل</b><i>قاضي الأدلة</i><p>يعيد فحص كل صورة قبل أن تصلك.</p></div></li><li style="--c:#8C80FF"><img src="../media/scribe.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>كاتب</b><i>الكاتب</i><p>يحوّل قراراتك المعتمدة إلى مسودات، ولا ينشر شيئًا.</p></div></li><li style="--c:#F76E7B"><img src="../media/maintainer.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>وافي</b><i>متابع البلاغات</i><p>يتابع البلاغات ويقول أيها يحتاج إعادة اختبار.</p></div></li><li style="--c:#CE79D2"><img src="../media/regression.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><div><b>حافظ</b><i>حافظ الإعادة</i><p>يعيد ما فشل حين يصل إصدار جديد.</p></div></li></ul></div></section>
 <section id="contact" class="end"><div class="in"><h2>أداة خاصة، وليست للتنزيل</h2><p class="lead">NJ-QA تطبيق Windows حول فريق من وكلاء Claude Code، بالعربية والإنجليزية. لتراه وهو يعمل، تواصل مع نادر.</p>
 <div class="cta"><a class="btn gold" href="https://nj-burrito.github.io/ar/">تواصل مع نادر</a></div>
 <nj-signature></nj-signature></div></section>
@@ -171,34 +192,34 @@ footer{border-top:1px solid var(--line);padding:28px var(--pad);display:flex;jus
 <footer><span>NJ-QA من صنع نادر الزغول (NJ-Burrito)</span><a href="https://nj-burrito.github.io/ar/">الصفحة الشخصية</a></footer>
 <script>(function(){
 "use strict";
-var T=9,quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var T=9.6,quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function ease(k){k=k<0?0:k>1?1:k;return k*k*(3-2*k)}
 function S(svg){
   var rtl=svg.getAttribute("data-rtl")==="1",q=function(s){return svg.querySelector(s)},
-    hole=q(".hole"),cone=q(".cone"),ring=q(".ring"),torch=q(".torch"),lit=q(".lit"),card=q(".card"),flash=q(".flash"),sana=q(".sana"),scrim=q(".scrim");
-  var mx=function(x){return rtl?900-x:x},P=[mx(748),790];
-  var K=[[0,330,206],[1.5,330,206],[2.1,430,206],[2.6,350,388],[3.1,470,690],[3.45,470,690],[4,300,570],[9,300,570]];
-  function at(t){for(var i=1;i<K.length;i++)if(t<=K[i][0]){var a=K[i-1],b=K[i],k=ease((t-a[0])/(b[0]-a[0]));return[a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]}return[300,570]}
+    hole=q(".hole"),warm=q(".warm"),haze=q(".haze"),ring=q(".ring"),torch=q(".torch"),lit=q(".lit"),card=q(".card"),flash=q(".flash"),sana=q(".sana"),scrim=q(".scrim");
+  var mx=function(x){return rtl?1000-x:x},P=[mx(725),815];
+  var K=[[0,330,262],[1.5,330,262],[2.1,430,432],[2.6,430,432],[3.1,500,720],[3.45,500,720],[4,370,600],[10,370,600]];
+  function at(t){for(var i=1;i<K.length;i++)if(t<=K[i][0]){var a=K[i-1],b=K[i],k=ease((t-a[0])/(b[0]-a[0]));return[a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]}return[370,600]}
   function beam(x,y,on){
-    var dx=x-P[0],dy=y-P[1],a=Math.atan2(dy,dx),L=Math.hypot(dx,dy)||1,tx=P[0]+160*Math.cos(a),ty=P[1]+160*Math.sin(a),nx=-dy/L*165,ny=dx/L*165;
-    torch.setAttribute("transform","translate("+P[0]+" "+P[1]+") rotate("+a*180/Math.PI+")");
-    cone.setAttribute("d","M"+tx+" "+ty+"L"+(x+nx)+" "+(y+ny)+"L"+(x-nx)+" "+(y-ny)+"Z");
-    hole.setAttribute("cx",x);hole.setAttribute("cy",y);hole.setAttribute("rx",330*(.4+.6*on));hole.setAttribute("ry",165*(.4+.6*on));
-    lit.style.opacity=on;cone.style.opacity=.16*on;
+    var dx=x-P[0],dy=y-P[1],a=Math.atan2(dy,dx),deg=a*180/Math.PI,tx=P[0]+235*Math.cos(a),ty=P[1]+235*Math.sin(a),s=.45+.55*on;
+    torch.setAttribute("transform","translate("+P[0]+" "+P[1]+") rotate("+deg+")");
+    haze.setAttribute("cx",tx);haze.setAttribute("cy",ty);
+    [hole,warm].forEach(function(e){e.setAttribute("cx",x);e.setAttribute("cy",y);e.setAttribute("rx",430*s);e.setAttribute("ry",225*s);e.setAttribute("transform","rotate("+deg+" "+x+" "+y+")")});
+    lit.style.opacity=on;haze.style.opacity=on;
   }
   function draw(r){ring.style.strokeDasharray="1";ring.style.strokeDashoffset=1-r;ring.style.opacity=r>0?1:0}
+  function calm(){card.style.opacity=0;scrim.style.opacity=0;flash.style.opacity=0}
   return{
     render:function(t){
-      var p=at(t),on=ease((t-1)/.35)*(1-ease((t-8.4)/.5));
-      beam(mx(p[0]),p[1],on);
-      draw(ease((t-4.1)/.8)*(1-ease((t-8.4)/.4)));
-      flash.style.opacity=t>5.1&&t<5.6?.85*(1-(t-5.1)/.5):0;
-      var c=ease((t-5.2)/.3)*(1-ease((t-8.4)/.4)),s=.62+.38*ease((t-5.5)/.9);
-      card.style.opacity=c;scrim.style.opacity=.78*c;card.setAttribute("transform","translate("+450*(1-s)+" "+(430*(1-s)+(1-s)*(mx(300)-450)*0)+") scale("+s+")");
-      sana.setAttribute("y",690+4*Math.sin(t*2*Math.PI/3));
+      var p=at(t),c=ease((t-5.8)/.3)*(1-ease((t-9)/.4)),gone=1-ease((t-5.6)/.3),on=ease((t-.7)/.4)*(1-ease((t-9)/.5));
+      beam(mx(p[0]),p[1],on*(1-c));
+      draw(ease((t-4.1)/.8)*gone);
+      flash.style.opacity=t>5.6&&t<5.9?.6*(1-Math.abs(t-5.75)/.15):0;
+      scrim.style.opacity=.9*c;torch.style.opacity=sana.style.opacity=1-c;
+      var s=.7+.3*ease((t-5.9)/.8);card.style.opacity=c;card.setAttribute("transform","translate("+500*(1-s)+" "+420*(1-s)+") scale("+s+")");
     },
-    point:function(x,y){card.style.opacity=0;scrim.style.opacity=0;flash.style.opacity=0;beam(x,y,1);draw(Math.hypot(x-mx(243),y-571)<260?1:0)},
-    still:function(){beam(mx(300),570,1);draw(1);card.style.opacity=0;scrim.style.opacity=0;flash.style.opacity=0}
+    point:function(x,y){calm();torch.style.opacity=sana.style.opacity=1;beam(x,y,1);draw(Math.hypot(x-mx(370),y-600)<230?1:0)},
+    still:function(){calm();beam(mx(370),600,1);draw(1)}
   };
 }
 window.NJQA=S;
@@ -206,11 +227,11 @@ var stage=document.getElementById("stage");if(!stage)return;
 var svg=stage.querySelector("svg"),sc=S(svg),btn=document.getElementById("pause"),acts=document.getElementById("stillacts");
 if(quiet){sc.still();btn.hidden=true;if(acts)acts.hidden=false}
 else{
-  var idle,t=0,last=null,paused=false,hover=false,seen=true,raf=0;
+  var idle,t=3.3,last=null,paused=false,hover=false,seen=true,raf=0;
   var tick=function(now){raf=0;if(paused||hover||!seen||document.hidden){last=null;return}
     if(last!==null)t=(t+Math.min(.1,(now-last)/1000))%T;last=now;sc.render(t);raf=requestAnimationFrame(tick)};
   var go=function(){if(!raf)raf=requestAnimationFrame(tick)};
-  sc.render(0);go();
+  sc.render(t);go();
   btn.addEventListener("click",function(){paused=!paused;btn.setAttribute("aria-pressed",paused);
     btn.textContent=btn.getAttribute(paused?"data-play":"data-pause");go()});
   svg.addEventListener("pointermove",function(e){if(e.pointerType!=="mouse"||paused)return;var m=svg.getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m);hover=true;sc.point(p.x,p.y);clearTimeout(idle);idle=setTimeout(function(){hover=false;go()},2000)});
@@ -218,15 +239,25 @@ else{
   document.addEventListener("visibilitychange",go);
   new IntersectionObserver(function(es){seen=es[0].isIntersecting;go()}).observe(stage);
 }
-var lamps=document.querySelectorAll(".lamp");
-if(!quiet&&"IntersectionObserver" in window){document.documentElement.classList.add("dim");
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("lit");io.unobserve(e.target)}})},{rootMargin:"0px 0px -22% 0px",threshold:.2});
-  lamps.forEach(function(el){io.observe(el)})}
-var film=document.querySelector("video");
-if(film&&!quiet)new IntersectionObserver(function(es){if(es[0].isIntersecting)film.play().catch(function(){});else film.pause()},{threshold:.4}).observe(film);
+var long=document.getElementById("long"),objs=[].slice.call(document.querySelectorAll("[data-lamp]")),
+  spot=document.getElementById("spot"),hand=document.getElementById("hand"),cur=null,now=null,anim=0,rtlp=document.documentElement.dir==="rtl";
+function box(el){var a=el.getBoundingClientRect(),b=long.getBoundingClientRect();return[a.left-b.left+a.width/2,a.top-b.top+a.height/2,a.width,a.height]}
+function paint(){var x=now[0],y=now[1],w=now[2],h=now[3],side=rtlp?-1:1,
+    hx=x+side*w*.2,hy=y+h/2+34,a=Math.atan2(y-hy,x-hx),cx=hx-85*Math.cos(a),cy=hy-85*Math.sin(a);
+  spot.style.setProperty("--x",x+"px");spot.style.setProperty("--y",y+"px");spot.style.setProperty("--rx",Math.max(220,w*.74)+"px");spot.style.setProperty("--ry",Math.max(150,h*.86)+"px");
+  hand.style.transform="translate("+(cx-95)+"px,"+(cy-36)+"px) rotate("+(a*180/Math.PI+170.5)+"deg)"+(rtlp?" scaleY(-1)":"")}
+function step(){var to=box(cur),d=0;for(var i=0;i<4;i++){now[i]+=(to[i]-now[i])*.11;d+=Math.abs(to[i]-now[i])}paint();anim=d>1?requestAnimationFrame(step):0}
+function choose(){var mid=innerHeight*.52,best=null,bd=1e9;objs.forEach(function(o){var r=o.getBoundingClientRect(),d=Math.abs(r.top+r.height/2-mid);if(d<bd){bd=d;best=o}});
+  if(best!==cur){if(cur)cur.classList.remove("lit");cur=best;cur.classList.add("lit")}
+  if(!now)now=box(cur);if(!anim)anim=requestAnimationFrame(step)}
+if(long&&!quiet){document.documentElement.classList.add("dim");addEventListener("scroll",choose,{passive:true});addEventListener("resize",choose);document.fonts.ready.then(choose)}
+var film=document.querySelector("video"),fb=document.getElementById("filmbtn");
+if(film){var held=quiet,vis=false;
+  var sync=function(){if(vis&&!held)film.play().catch(function(){});else film.pause();fb.textContent=fb.getAttribute(held?"data-play":"data-pause");fb.setAttribute("aria-pressed",held)};
+  fb.addEventListener("click",function(){held=!held;vis=true;sync()});
+  new IntersectionObserver(function(es){vis=es[0].isIntersecting;sync()},{threshold:.35}).observe(film)}
 var out=document.getElementById("stamp");
-document.querySelectorAll("[data-stamp]").forEach(function(b){b.addEventListener("click",function(){out.textContent=b.getAttribute("data-stamp");
-  out.classList.remove("in");void out.offsetWidth;out.classList.add("in")})});
+document.querySelectorAll("[data-stamp]").forEach(function(b){b.addEventListener("click",function(){out.textContent=b.getAttribute("data-stamp")})});
 })();</script>
 </body>
 </html>
