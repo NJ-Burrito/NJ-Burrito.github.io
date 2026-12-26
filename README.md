@@ -26,7 +26,7 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 |---|---|
 | [QA-Wrap](https://nj-burrito.github.io/QA-Wrap/) | Browser extension that records a test and writes the bug report |
 | [Business-Wrap](https://nj-burrito.github.io/Business-Wrap/) | Requirements documents in Arabic and English |
-| [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/) | A working method in 63 skills |
+| [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/) | A working method in 64 skills |
 | [NJ-Whip](https://nj-burrito.github.io/NJ-Whip/) | An on-screen whip for Windows |
 | [Profile-Wrap](https://nj-burrito.github.io/Profile-Wrap/) | LinkedIn posts, your approval first |
 | [Story-Wrap](https://nj-burrito.github.io/story-wrap/) | Arabic animated story reels |
