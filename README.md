@@ -14,7 +14,7 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 | Path | Page |
 |---|---|
 | `index.html`, `ar/index.html` | Portfolio, English and Arabic |
-| `nj-qa/` | [NJ-QA](https://nj-burrito.github.io/nj-qa/) site, English and Arabic |
+| `nj-qa/` | Sends old links to the [NJ-QA](https://nj-burrito.github.io/NJ-QA/) site |
 | `story-wrap/` | [Story-Wrap](https://nj-burrito.github.io/story-wrap/) site and its series pages |
 | `posts/` | Post media |
 | `privacy/`, `terms/` | Privacy and terms |
