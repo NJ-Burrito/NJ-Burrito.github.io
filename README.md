@@ -24,15 +24,19 @@ The portfolio of Nader Alzghoul (NJ-Burrito), QA Automation Engineer in Amman, J
 
 | Tool | What it does |
 |---|---|
-| [QA-Wrap](https://nj-burrito.github.io/QA-Wrap/) | Browser extension that records a test and writes the bug report |
-| [Business-Wrap](https://nj-burrito.github.io/Business-Wrap/) | Requirements documents in Arabic and English |
 | [NJ-Kit](https://nj-burrito.github.io/NJ-Kit/) | A kit of 64 skills for Claude Code |
-| [NJ-Whip](https://nj-burrito.github.io/NJ-Whip/) | An on-screen whip for Windows |
+| [NJ-QA](https://nj-burrito.github.io/NJ-QA/) | A crew of 14 that checks what was called fixed; you decide |
+| [QA-Wrap](https://nj-burrito.github.io/QA-Wrap/) | Browser extension that records a test and writes the bug report |
+| [Business-Wrap](https://nj-burrito.github.io/Business-Wrap/) | Documents in Arabic and English, 17 types |
+| [NJ-Aris](https://nj-burrito.github.io/NJ-Aris/) | Requirements document to ARIS workflow, every box checked |
+| [NJ-Crew](https://nj-burrito.github.io/NJ-Crew/) | A method for running a crew of AI agents |
+| [NJ-UXmaxing](https://nj-burrito.github.io/NJ-UXmaxing/) | A method, rulebook and skills for UX work with AI agents |
 | [Profile-Wrap](https://nj-burrito.github.io/Profile-Wrap/) | LinkedIn posts, your approval first |
 | [Story-Wrap](https://nj-burrito.github.io/story-wrap/) | Arabic animated story reels |
-| [NJ-Flush](https://nj-burrito.github.io/NJ-Flush/) | Free Windows RAM cleaner |
+| [NJ-Whip](https://nj-burrito.github.io/NJ-Whip/) | An on-screen whip for Windows |
+| [NJ-Flush](https://nj-burrito.github.io/NJ-Flush/) | Free RAM, CPU and GPU flusher for Windows |
 | [NJ-Sort](https://nj-burrito.github.io/NJ-Sort/) | Keeps Windows desktop icons where you put them |
-| [NJ-Wallpaper](https://nj-burrito.github.io/NJ-Wallpaper/) | Light live wallpaper for Windows with a seasonal pet |
+| [NJ-Wallpaper](https://nj-burrito.github.io/NJ-Wallpaper/) | Light live wallpaper for Windows with small pets |
 | [NJ-Camera](https://nj-burrito.github.io/NJ-Camera/) | Webcam effects for Windows, 253 of them |
 | [NJ-Font](https://nj-burrito.github.io/NJ-Font/) | Four free font families for Arabic and Latin |
 
